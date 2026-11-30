@@ -10,23 +10,24 @@
   const PROJECTS_DATA = {
     cba: {
       title: "CBSE Aakalan (CBA Platform)",
-      category: "Enterprise Assessment Architecture",
+      category: "Enterprise Assessment & RAG Auditing",
       company: "Dhira Software Labs",
-      tagline: "High-concurrency assessment management and dynamic blueprint calculation system for educational institutions.",
+      tagline: "Enterprise assessment platform featuring dual-mode paper creation, RAG-powered plagiarism auditing, and Item Response Sheet (IRS) tracking.",
       architecture: [
-        { title: "Frontend Layer", desc: "React 19 + TanStack Query" },
-        { title: "API Gateway", desc: "Express RESTful Endpoints" },
-        { title: "Synthesis Engine", desc: "jsPDF Client Document Synthesizer" },
-        { title: "Data Storage", desc: "SQL Relational Schemas" }
+        { title: "Frontend Layer", desc: "React 19 + TypeScript + TanStack Query" },
+        { title: "Assessment Engine", desc: "Dual-Mode Paper Drafting & Tiptap Formulas" },
+        { title: "AI & Audit Pipeline", desc: "RAG-Powered Plagiarism Detection System" },
+        { title: "Synthesis & Export", desc: "jsPDF Client Synthesizer + Vitest" }
       ],
-      problemSolved: "Manual blueprint assessment creation was error-prone, slow, and non-standardized across hundreds of test centers.",
+      problemSolved: "Manual blueprint assessment creation was error-prone, question originality was difficult to audit across internal banks, and multi-iteration student response records lacked automated tracking.",
       highlights: [
-        "Architected reactive assessment management workflows using React 19 and TanStack Query with optimistic UI updates.",
-        "Engineered client-side high-precision question paper & blueprint PDF synthesizer using jsPDF, reducing server computation load by 60%.",
-        "Implemented secure JWT authentication rotation and role-based access control for educators and administrators.",
-        "Built responsive data grids with automated marks calculation, weightage distribution, and validation rules."
+        "Architected an enterprise assessment platform featuring dual-mode paper creation (manual drafting & automated algorithmic generation).",
+        "Built an Item Response Sheet (IRS) module to log, track, and analyze multi-iteration student response records across evaluation cycles.",
+        "Engineered a RAG-powered plagiarism detection system to audit question originality against internal question banks and web sources.",
+        "Implemented multi-role RBAC dashboards (Admin, Teacher) with granular Admin UI control over system features and user interfaces.",
+        "Built rich-text question authoring tools supporting dynamic formulas, client-side PDF exports (jsPDF), and silent JWT refresh interceptors."
       ],
-      techStack: ["React 19", "TypeScript", "TanStack Query", "Node.js", "Express", "jsPDF", "REST APIs", "CSS Modules"],
+      techStack: ["React 19", "TypeScript", "RAG", "Node.js", "TanStack Query", "Tailwind CSS", "Tiptap", "Vitest", "jsPDF"],
       github: "https://github.com/Kashifahrari"
     },
     stayease: {
@@ -51,24 +52,24 @@
       github: "https://github.com/Kashifahrari"
     },
     megavlog: {
-      title: "Mega-Vlog Platform",
-      category: "Cloud BaaS & React SPA",
-      company: "Cloud Blogging Platform",
-      tagline: "Modern scalable blogging ecosystem powered by Appwrite Cloud Backend-as-a-Service and Redux Toolkit state management.",
+      title: "Mega-Vlog – Blogging Website",
+      category: "Full-Stack Web & Agentic AI",
+      company: "AI-Powered Blogging Platform",
+      tagline: "Modern full-stack blogging platform with Appwrite cloud services and an experimental AI-powered writing assistant powered by RAG + LangGraph.",
       architecture: [
-        { title: "React SPA", desc: "React 19 + Redux Toolkit" },
-        { title: "Editor Pipeline", desc: "TinyMCE WYSIWYG Engine" },
-        { title: "Cloud BaaS", desc: "Appwrite Cloud SDK Service" },
-        { title: "Media Bucket", desc: "Encrypted Storage & CDN" }
+        { title: "React SPA", desc: "React + Tailwind CSS" },
+        { title: "Agentic Writing Assistant", desc: "LangGraph + RAG Orchestration" },
+        { title: "Streaming Engine", desc: "Token Streaming & Output Guardrails" },
+        { title: "Cloud BaaS", desc: "Appwrite Auth, Database & Storage" }
       ],
-      problemSolved: "Content creators needed a lightning-fast, distraction-free blogging portal with instant media uploads, draft persistence, and responsive reading views.",
+      problemSolved: "Content creators needed a lightning-fast blogging portal with instant media uploads, draft persistence, and an intelligent AI assistant with reliable output guardrails.",
       highlights: [
-        "Integrated TinyMCE rich-text editor with markdown compatibility and client-side image compression.",
-        "Architected centralized global state with Redux Toolkit, providing instantaneous post feed hydration and state rollback.",
-        "Implemented secure Appwrite BaaS authentication with session cookies and fine-grained collection read/write permissions.",
-        "Engineered slug-based dynamic routing and responsive dark-mode optimized reading views."
+        "Built a full-stack blogging platform with Appwrite for user authentication, session management, and cloud image storage.",
+        "Integrated an experimental AI-powered writing assistant using RAG + LangGraph with streaming responses and output guardrails.",
+        "Developed real-time user dashboard features enabling full-stack CRUD capabilities for multimedia blog content.",
+        "Engineered deterministic safety boundaries, tokenization budgets, and responsive dark-mode reading views."
       ],
-      techStack: ["React.js", "Redux Toolkit", "Appwrite Cloud", "Tailwind CSS", "TinyMCE", "JavaScript (ES6+)"],
+      techStack: ["React", "Tailwind CSS", "Appwrite", "RAG", "LangGraph", "Python", "CRUD"],
       github: "https://github.com/Kashifahrari"
     },
     attendance: {

@@ -17,14 +17,16 @@
       "greeting": "Hi, I'm",
       "name": "Mohd Kashif Ahrari",
       "im_a": "I engineer",
-      "description": "Software Engineer at Dhira Software Labs & Full-Stack Developer with 8.66 CGPA (86.6%). Experienced in React 19, React Flow, TypeScript, Node.js, Express, Java DSA, SQL, and enterprise-grade platforms.",
+      "description": "Software Engineer at Dhira Software Labs & Full-Stack / Agentic AI Developer with 8.66 CGPA (86.6%). Experienced in Agentic AI, RAG, LangGraph, React 19, React Flow, TypeScript, Node.js, and enterprise-grade platforms.",
       "explore": "Explore My Work 🚀",
       "contact": "Get in Touch ✉️",
       "resume": "Learn More About Me 📄"
     },
     "typed": [
       "Enterprise Full-Stack Applications",
+      "Agentic AI & Multi-Agent Pipelines",
       "Interactive React Flow Canvases",
+      "RAG Systems & Autonomous Workflows",
       "Robust Backend REST APIs",
       "Modern React 19 & TypeScript UIs"
     ],
@@ -33,7 +35,7 @@
       "cgpa_desc": "Cambridge Institute of Tech",
       "internships": "Software Engineer",
       "internships_desc": "Dhira Software Labs & SM Web Solutions",
-      "readers": "61,000+ Reads",
+      "readers": "80,000+ Reads",
       "readers_desc": "GeeksforGeeks Top Tech Author",
       "projects": "10+ Projects",
       "projects_desc": "Full-Stack, React Flow & APIs"
@@ -41,7 +43,7 @@
     "home": {
       "title": "Hi, I'm <span>Mohd Kashif</span>",
       "subtitle": "Software Engineer & Full-Stack Developer",
-      "paragraph": "Hello, I'm Mohd Kashif, a Software Engineer at Dhira Software Labs with a strong foundation in React 19, TypeScript, React Flow, Java, Python, and Node.js. Completed coursework in Data Structures and Algorithms, published author on GeeksforGeeks with 61,000+ readers, and winner of inter-college front-end competitions.",
+      "paragraph": "Hello, I'm Mohd Kashif, a Software Engineer at Dhira Software Labs with a strong foundation in Agentic AI, LangGraph, RAG, React 19, TypeScript, React Flow, and Node.js microservices. Published author on GeeksforGeeks with 80,000+ readers, and winner of inter-college front-end competitions.",
       "explore": "Explore More",
       "contact": "Contact Me",
       "imageAlt": "Portrait of Mohd Kashif Ahrari"
@@ -51,7 +53,7 @@
       "heading": "About <span>Me</span>",
       "subtitle": "Software Engineer & Full-Stack Developer",
       "greeting": "Hi there! Glad to see you here.",
-      "bio": "Hello! I am <strong>Mohd Kashif</strong>, a Software Engineer at <strong>Dhira Software Labs</strong> (promoted from Full-Stack Intern) and Computer Science graduate from <strong>Cambridge Institute of Technology</strong> (8.66 CGPA / 86.6%). I specialize in <strong>React 19, TypeScript, React Flow, Node.js, Express, Java (DSA),</strong> and <strong>SQL / MongoDB</strong>. I have engineered platforms like <strong>CBSE Aakalan (CBA Platform)</strong>, <strong>Stay Ease Rental Platform</strong>, and <strong>Mega-Vlog</strong>. Additionally, I am a published author on <strong>GeeksforGeeks with 61,000+ readers</strong> and proficient in AI-assisted productivity tools like ChatGPT and GitHub Copilot.",
+      "bio": "Hello! I am <strong>Mohd Kashif</strong>, a Software Engineer at <strong>Dhira Software Labs</strong> (promoted from Full-Stack Intern) and Computer Science graduate from <strong>Cambridge Institute of Technology</strong> (8.66 CGPA / 86.6%). I specialize in <strong>Agentic AI, RAG, LangGraph, React 19, TypeScript, React Flow, Node.js, Express, Java (DSA),</strong> and <strong>SQL / MongoDB</strong>. I have engineered platforms like <strong>CBSE Aakalan (CBA Platform)</strong>, <strong>Stay Ease Rental Platform</strong>, and <strong>Mega-Vlog</strong>. Additionally, I am a published author on <strong>GeeksforGeeks with 80,000+ readers</strong> and proficient in AI-assisted productivity tools like ChatGPT and GitHub Copilot.",
       "paragraph": "I create high-performance, accessible, and responsive enterprise web architectures with modern design systems and intuitive user experiences.",
       "cta": "Let's Talk",
       "contact": "Contact Me",
@@ -62,7 +64,7 @@
       "subtitle": "A showcase of enterprise platforms, full-stack systems, and production engineering solutions I've engineered.",
       "project1": {
         "title": "CBSE Aakalan (CBA Platform)",
-        "desc": "Enterprise assessment management platform for CBSE developed at Dhira Software Labs, featuring automated question banking, rich formula authoring, TanStack Query state management, and print-ready PDF export via jsPDF.",
+        "desc": "Enterprise assessment management platform for CBSE developed at Dhira Software Labs, featuring automated question banking, Item Response Sheet (IRS) module, RAG-powered plagiarism audit, TanStack Query state management, and print-ready PDF export via jsPDF.",
         "link": "Explore Project 🚀"
       },
       "project2": {
@@ -72,7 +74,7 @@
       },
       "project3": {
         "title": "Mega-Vlog : Blogging Website",
-        "desc": "A modern responsive blogging platform built with React, Tailwind CSS, and Appwrite backend for authentication, database content storage, and media uploads.",
+        "desc": "A modern responsive blogging platform built with React, Tailwind CSS, Appwrite, RAG, and LangGraph for real-time AI-assisted article generation with output guardrails and media management.",
         "link": "View Details 📊"
       },
       "project4": {
@@ -114,14 +116,14 @@
     "experience": {
       "title": "Experience",
       "exp0": {
-        "year": "Sep 2025 – Present",
+        "year": "Jan 2026 – Present (Intern: Sep 2025 – Dec 2025)",
         "title": "Software Engineer – Dhira Software Labs Pvt. Ltd",
-        "desc": "Promoted from Full-Stack Intern after 3 months. Engineered full-stack web applications with <b>React 19</b> frontend and <b>Node.js</b> backend. Built interactive Canvas Frontend modules using <b>React Flow</b>. Built responsive UIs using <b>Tailwind CSS, SCSS, and Material-UI</b> in agile sprints."
+        "desc": "Promoted to full-time Software Engineer following high internship performance (Full Stack Intern: Sep 2025 – Dec 2025). Engineered full-stack web applications with <b>React 19</b> frontend and <b>Node.js</b> microservices. Built interactive Canvas Frontend modules using <b>React Flow</b>. Built responsive UIs using <b>Tailwind CSS, SCSS, and Material-UI</b> in agile sprints."
       },
       "exp1": {
-        "year": "Feb 2025 – Sep 2025",
-        "title": "Backend Intern – SM Web Solutions Pvt. Ltd",
-        "desc": "Built and integrated RESTful APIs using <b>Node.js</b> and <b>Express.js</b>. Designed and optimized SQL queries to improve database performance across <b>MySQL and MongoDB</b>."
+        "year": "Mar 2025 – Aug 2025",
+        "title": "Backend Developer Intern – SM WEB SOLUTIONS PVT. LTD",
+        "desc": "Built and integrated RESTful APIs using <b>Node.js</b> and <b>Express.js</b>. Designed and optimized SQL queries to improve database performance across <b>MySQL and MongoDB</b>. Executed full CRUD operations and data modeling."
       },
       "exp2": {
         "year": "Sep 2024 – Feb 2025",
@@ -131,9 +133,9 @@
       "exp3": {
         "year": "2024 (3 Months)",
         "title": "Content Writer Intern – GeeksforGeeks",
-        "desc": "Published technical articles read by <b>61,000+ readers</b>, covering programming and DOM architecture. Recognized with a certificate of internship for exceptional contribution.",
+        "desc": "Published technical articles read by <b>80,000+ readers</b>, covering programming and DOM architecture. Recognized with a certificate of internship for exceptional contribution.",
         "articleHead": "Top Featured Article:",
-        "link": "JavaScript HTML DOM (61,000+ Reads)",
+        "link": "JavaScript HTML DOM (80,000+ Reads)",
         "more": "And many more..."
       }
     },
@@ -151,9 +153,11 @@
         "web_dev": "Full-Stack Web Architecture",
         "backend_api": "RESTful APIs & State Management",
         "ai_productivity": "AI-Assisted Productivity (Copilot / LLMs)",
-        "content_writing": "Technical Authoring (61K+ GFG Reads)",
+        "content_writing": "Technical Authoring (80K+ GFG Reads)",
         "teamwork": "Agile Sprints & Team Leadership",
-        "leadership": "Competition Organization (Decode to Code)"
+        "leadership": "Competition Organization (Decode to Code)",
+        "agentic_ai": "Agentic AI & LangGraph",
+        "rag_agents": "RAG & Multi-Agent Systems"
       }
     },
     "footer": {
@@ -219,21 +223,81 @@
       "modal_next": "Next"
     },
     "certs": {
-      "cert1": { "org": "Govt of India", "title": "NIPAM - IP Rights", "desc": "National Intellectual Property Awareness Mission" },
-      "cert2": { "org": "IBM", "title": "IBM - API Development", "desc": "API Design, Architecture & Backend Integration" },
-      "cert3": { "org": "Rooman Tech", "title": "Web Developer Internship", "desc": "Front-End & Responsive Web Engineering" },
-      "cert4": { "org": "Wadhwani Foundation", "title": "Employability Foundations", "desc": "93-Hour Professional Core Competencies" },
-      "cert5": { "org": "Infosys Springboard", "title": "Responsive Web Development", "desc": "Modern HTML5, CSS3 & JavaScript Web Apps" },
-      "cert6": { "org": "Infosys Springboard", "title": "Browsing the Web & Networking", "desc": "Web Architecture, HTTP Protocols & Networking" },
-      "cert7": { "org": "Udemy", "title": "The Complete JavaScript Course", "desc": "ES6+, Asynchronous JS, DOM & OOP Patterns" },
-      "cert8": { "org": "OpenWeaver", "title": "JavaScript Programming", "desc": "Core JavaScript Logic & Algorithms" },
-      "cert9": { "org": "GeeksforGeeks", "title": "Content Writing Internship", "desc": "Technical Article Writing on DSA & Programming" },
-      "cert10": { "org": "FutureSkills Prime", "title": "Digital 101 Journey", "desc": "NASSCOM & Govt of India Digital Skill Initiative" },
-      "cert11": { "org": "IIT Allahabad", "title": "Android App Development", "desc": "Summer Internship - Effervescence IIT Allahabad" },
-      "cert12": { "org": "Aqmenz Automation", "title": "Python & Application Projects", "desc": "Python Libraries, Automation & Projects" },
-      "cert13": { "org": "DSCI Govt of India", "title": "Cyber Security Awareness", "desc": "Information Security & Threat Prevention" },
-      "cert14": { "org": "IIT Allahabad", "title": "Blockchain for Beginners", "desc": "Summer Internship - Distributed Ledgers & Web3" },
-      "cert15": { "org": "Blockchain Council", "title": "Foundations of Blockchain", "desc": "Cryptographic Hash Functions & Smart Contracts" }
+      "cert1": {
+        "org": "Govt of India",
+        "title": "NIPAM - IP Rights",
+        "desc": "National Intellectual Property Awareness Mission"
+      },
+      "cert2": {
+        "org": "IBM",
+        "title": "IBM - API Development",
+        "desc": "API Design, Architecture & Backend Integration"
+      },
+      "cert3": {
+        "org": "Rooman Tech",
+        "title": "Web Developer Internship",
+        "desc": "Front-End & Responsive Web Engineering"
+      },
+      "cert4": {
+        "org": "Wadhwani Foundation",
+        "title": "Employability Foundations",
+        "desc": "93-Hour Professional Core Competencies"
+      },
+      "cert5": {
+        "org": "Infosys Springboard",
+        "title": "Responsive Web Development",
+        "desc": "Modern HTML5, CSS3 & JavaScript Web Apps"
+      },
+      "cert6": {
+        "org": "Infosys Springboard",
+        "title": "Browsing the Web & Networking",
+        "desc": "Web Architecture, HTTP Protocols & Networking"
+      },
+      "cert7": {
+        "org": "Udemy",
+        "title": "The Complete JavaScript Course",
+        "desc": "ES6+, Asynchronous JS, DOM & OOP Patterns"
+      },
+      "cert8": {
+        "org": "OpenWeaver",
+        "title": "JavaScript Programming",
+        "desc": "Core JavaScript Logic & Algorithms"
+      },
+      "cert9": {
+        "org": "GeeksforGeeks",
+        "title": "Content Writing Internship",
+        "desc": "Technical Article Writing on DSA & Programming"
+      },
+      "cert10": {
+        "org": "FutureSkills Prime",
+        "title": "Digital 101 Journey",
+        "desc": "NASSCOM & Govt of India Digital Skill Initiative"
+      },
+      "cert11": {
+        "org": "IIT Allahabad",
+        "title": "Android App Development",
+        "desc": "Summer Internship - Effervescence IIT Allahabad"
+      },
+      "cert12": {
+        "org": "Aqmenz Automation",
+        "title": "Python & Application Projects",
+        "desc": "Python Libraries, Automation & Projects"
+      },
+      "cert13": {
+        "org": "DSCI Govt of India",
+        "title": "Cyber Security Awareness",
+        "desc": "Information Security & Threat Prevention"
+      },
+      "cert14": {
+        "org": "IIT Allahabad",
+        "title": "Blockchain for Beginners",
+        "desc": "Summer Internship - Distributed Ledgers & Web3"
+      },
+      "cert15": {
+        "org": "Blockchain Council",
+        "title": "Foundations of Blockchain",
+        "desc": "Cryptographic Hash Functions & Smart Contracts"
+      }
     },
     "progress": {
       "badge": "Live Build-in-Public Engineering Log",
@@ -275,11 +339,11 @@
       }
     },
     "publications": {
-      "badge": "GeeksforGeeks Author • 61,000+ Readers",
+      "badge": "GeeksforGeeks Author • 80,000+ Readers",
       "heading": "Technical <span>Publications</span>",
       "subtitle": "Authored in-depth technical guides, web architecture, and mathematical computing articles on GeeksforGeeks.",
       "read_article": "Read on GeeksforGeeks ↗",
-      "view_all": "View All Publications on GeeksforGeeks (61K+ Reads) 🚀",
+      "view_all": "View All Publications on GeeksforGeeks (80K+ Reads) 🚀",
       "article_1": {
         "title": "Chi-Square (χ²) Test in Statistics",
         "category": "Statistics & Mathematics",
@@ -288,7 +352,7 @@
       "article_2": {
         "title": "JavaScript HTML DOM Architecture",
         "category": "Frontend & Web APIs",
-        "desc": "DOM tree traversals, node manipulation, dynamic rendering, and modern event delegation mechanisms (61,000+ reads)."
+        "desc": "DOM tree traversals, node manipulation, dynamic rendering, and modern event delegation mechanisms (80,000+ reads)."
       },
       "article_3": {
         "title": "Common Debugging Techniques for JavaScript",

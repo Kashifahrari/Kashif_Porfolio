@@ -101,35 +101,41 @@ Available commands:
   <span class="t-badge">exit</span>        - Close the CLI window
     `,
     about: `
-<strong>Mohd Kashif Ahrari</strong> — Software Engineer & Full-Stack Developer
+<strong>Mohd Kashif Ahrari</strong> — Software Engineer & Agentic AI / Full-Stack Developer
 • <strong>Current Role:</strong> Software Engineer at Dhira Software Labs (Remote)
 • <strong>Location:</strong> Gorakhpur, Uttar Pradesh, India (Open to Relocation)
-• <strong>Education:</strong> B.E in Computer Science & Engineering from Cambridge Institute of Technology (8.66 CGPA / 86.6%)
-• <strong>Author:</strong> Published Technical Author on GeeksforGeeks with <strong>61,000+ readers</strong>
-• <strong>Specialization:</strong> React 19, TypeScript, React Flow, Node.js, Express, Java (DSA), SQL & MongoDB
+• <strong>Education:</strong> B.E in Computer Science & Engineering from Cambridge Institute of Technology (8.66 CGPA / 86.6%, 2021 – 2025)
+• <strong>Author:</strong> Published Technical Author on GeeksforGeeks with <strong>80,000+ readers</strong>
+• <strong>Specialization:</strong> Agentic AI, RAG, LangGraph, React 19, TypeScript, React Flow, Node.js, Express, Java (DSA), SQL & MongoDB
     `,
     skills: `
 <strong>Core Technical Stack:</strong>
-  • <strong>Languages:</strong> JavaScript (ES6+), TypeScript, Java, Python, SQL, HTML5, CSS3/SCSS
-  • <strong>Frontend:</strong> React 19, React Flow (@xyflow/react), TanStack Query, Vite, Tailwind CSS, Bootstrap 5
+  • <strong>AI / GenAI:</strong> Agentic AI, RAG, LangGraph, Multi-Agent Systems, ReAct Pattern, Prompt Engineering, Streaming Responses, Tokenization, MCP, Eval, Observability, Guardrails
+  • <strong>Languages:</strong> Java (DSA), JavaScript (ES6+), TypeScript, Python, SQL, HTML5, CSS3/SCSS
+  • <strong>Frontend:</strong> React 19, React Flow (@xyflow/react), TanStack Query, Vite, Tailwind CSS, Bootstrap 5, Material-UI
   • <strong>Backend & APIs:</strong> Node.js, Express.js, RESTful APIs, JWT Auth, Passport.js, Appwrite
-  • <strong>Databases:</strong> MongoDB, MySQL, PostgreSQL
+  • <strong>Databases:</strong> MongoDB, MySQL
   • <strong>Tools & DevOps:</strong> Git, GitHub, Postman, jsPDF, Webpack, Vercel, VS Code
+  • <strong>Currently Exploring:</strong> LLM Core Architectures, Multi-agent Orchestration, ARC-AGI Benchmarking Evaluation
     `,
     projects: `
 <strong>Featured Production Projects:</strong>
-  1. <strong>CBSE Aakalan (CBA Platform)</strong> — Assessment management system for CBSE at Dhira Software Labs.
-  2. <strong>Stay Ease Rental Platform</strong> — Full-stack rental web app with Passport.js authentication & CRUD listings.
-  3. <strong>Mega-Vlog</strong> — Modern blogging platform powered by React & Appwrite backend.
+  1. <strong>CBSE Aakalan (CBA Platform)</strong> — Assessment management system with RAG-powered plagiarism auditing, automated paper generation & IRS module.
+  2. <strong>Mega-Vlog</strong> — Blogging platform featuring an experimental AI-powered writing assistant using RAG + LangGraph with streaming & output guardrails.
+  3. <strong>Stay Ease Rental Platform</strong> — Full-stack rental web app with Passport.js authentication & CRUD listings.
   4. <strong>Student Attendance Management System</strong> — Real-time attendance calculation engine in PHP & MySQL.
     `,
     experience: `
 <strong>Professional Experience:</strong>
-  • <strong>Software Engineer (Remote)</strong> @ Dhira Software Labs (Feb 2026 – Present)
+  • <strong>Software Engineer (Remote)</strong> @ Dhira Software Labs (Jan 2026 – Present)
     - Promoted from Full-Stack Intern to full-time Software Engineer.
-    - Engineered CBSE Aakalan platform with TanStack Query and client-side PDF generation.
-  • <strong>Web Developer Intern</strong> @ Rooman Technologies (Aug 2023 – Sep 2023)
-    - Built responsive web modules and backend API integrations.
+    - Architected CBSE Aakalan platform with RAG plagiarism detection, TanStack Query, and client-side PDF generation.
+  • <strong>Full Stack Intern</strong> @ Dhira Software Labs (Sep 2025 – Dec 2025)
+    - Built responsive full-stack applications and engineered custom React Flow canvas components.
+  • <strong>Backend Developer Intern</strong> @ SM Web Solutions (Remote) (Mar 2025 – Aug 2025)
+    - Built RESTful APIs using Node.js & Express; optimized SQL and MongoDB database queries.
+  • <strong>Technical Author & Intern</strong> @ GeeksforGeeks (80,000+ Global Readers)
+    - Authored high-impact technical articles covering DOM architecture, graph theory, and statistics.
     `,
     certs: `
 <strong>Verified Industry Credentials (15 Total):</strong>

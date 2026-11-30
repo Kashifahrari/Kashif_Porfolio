@@ -1,4 +1,4 @@
-﻿import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import "../../styles/about.css";
 import { useLanguage } from "../../context/LanguageContext";
@@ -86,7 +86,7 @@ const AboutPage = () => {
                 </div>
                 <div className="info-chip">
                   <i className="bx bx-book-reader"></i>
-                  <span>61,000+ Reads on GFG</span>
+                  <span>80,000+ Reads on GFG</span>
                 </div>
                 <div className="info-chip">
                   <i className="bx bx-award"></i>
@@ -94,7 +94,7 @@ const AboutPage = () => {
                 </div>
                 <div className="info-chip">
                   <i className="bx bx-code-alt"></i>
-                  <span>React 19, React Flow & Node.js</span>
+                  <span>Agentic AI, React 19 & Node.js</span>
                 </div>
               </div>
 
@@ -185,11 +185,11 @@ const AboutPage = () => {
                 <div className="glass-card timeline-card">
                   <div className="timeline-dot"></div>
                   <span className="timeline-year">
-                    <i className="bx bxs-calendar"></i> <span>{t("experience.exp1.year") || "Feb 2025 - Sep 2025"}</span>
+                    <i className="bx bxs-calendar"></i> <span>{t("experience.exp1.year") || "Mar 2025 - Aug 2025"}</span>
                   </span>
-                  <h4 className="card-role">{t("experience.exp1.title") || "Backend Intern – SM Web Solutions Pvt. Ltd"}</h4>
+                  <h4 className="card-role">{t("experience.exp1.title") || "Backend Developer Intern – SM WEB SOLUTIONS PVT. LTD"}</h4>
                   <p className="card-details">
-                    Built and integrated RESTful APIs using <b>Node.js</b> and <b>Express.js</b>. Designed and optimized SQL queries to improve database performance across <b>MySQL and MongoDB</b>.
+                    Built and integrated RESTful APIs using <b>Node.js</b> and <b>Express.js</b>. Designed and optimized SQL queries to improve database performance across <b>MySQL and MongoDB</b>. Executed full CRUD operations and data modeling.
                   </p>
                 </div>
 
@@ -201,7 +201,7 @@ const AboutPage = () => {
                   </span>
                   <h4 className="card-role">{t("experience.exp3.title") || "Content Writer Intern – GeeksforGeeks"}</h4>
                   <p className="card-details">
-                    Published technical articles read by <b>61,000+ readers</b>, covering programming and DOM architecture. Recognized with a certificate of internship for exceptional contribution.
+                    Published technical articles read by <b>80,000+ readers</b>, covering programming and DOM architecture. Recognized with a certificate of internship for exceptional contribution.
                   </p>
                   <div className="article-link-wrap">
                     <span>{t("experience.exp3.articleHead") || "Top Featured Article:"}</span>&nbsp;
@@ -211,7 +211,7 @@ const AboutPage = () => {
                       rel="noopener noreferrer"
                       className="inline-link"
                     >
-                      JavaScript HTML DOM (61,000+ Reads) <i className="bx bx-link-external"></i>
+                      JavaScript HTML DOM (80,000+ Reads) <i className="bx bx-link-external"></i>
                     </a>
                   </div>
                 </div>
@@ -241,6 +241,8 @@ const AboutPage = () => {
 
               <div className="skills-list">
                 {[
+                  { key: "skills.items.agentic_ai", defaultVal: "Agentic AI & LangGraph", pct: 92 },
+                  { key: "skills.items.rag_agents", defaultVal: "RAG & Multi-Agent Systems", pct: 90 },
                   { key: "skills.items.react_reactflow", defaultVal: "React 19 & React Flow", pct: 90 },
                   { key: "skills.items.nodejs_express", defaultVal: "Node.js & Express.js", pct: 88 },
                   { key: "skills.items.typescript_js", defaultVal: "TypeScript & ES6+", pct: 85 },
@@ -274,8 +276,8 @@ const AboutPage = () => {
                 {[
                   { key: "skills.items.web_dev", defaultVal: "Full-Stack Architecture", pct: 90 },
                   { key: "skills.items.backend_api", defaultVal: "RESTful APIs & State Mgmt", pct: 88 },
-                  { key: "skills.items.ai_productivity", defaultVal: "AI-Assisted Productivity (Copilot)", pct: 95 },
-                  { key: "skills.items.content_writing", defaultVal: "Technical Authoring (61K+ GFG)", pct: 92 },
+                  { key: "skills.items.ai_productivity", defaultVal: "AI-Assisted Productivity (Copilot / LLMs)", pct: 95 },
+                  { key: "skills.items.content_writing", defaultVal: "Technical Authoring (80K+ GFG)", pct: 92 },
                   { key: "skills.items.teamwork", defaultVal: "Agile Sprints & Leadership", pct: 100 },
                   { key: "skills.items.leadership", defaultVal: "Contest Organization (Decode to Code)", pct: 95 },
                 ].map((s) => (
@@ -336,23 +338,23 @@ const AboutPage = () => {
                 <i className="bx bx-book-reader"></i>
               </div>
               <h4 style={{ fontFamily: "var(--font-display)", fontSize: "1.85rem", fontWeight: 700, color: "var(--text-color)", marginBottom: "0.6rem" }}>
-                61,000+ Reads on GFG 📚
+                80,000+ Reads on GFG 📚
               </h4>
               <p style={{ fontSize: "1.35rem", color: "var(--text-muted)", lineHeight: 1.5 }}>
-                Published technical author on GeeksforGeeks covering DOM API architecture with 61k+ global readers.
+                Published technical author on GeeksforGeeks covering DOM API architecture with 80k+ global readers.
               </p>
             </div>
 
-            {/* Achievement 4: AI-Assisted Productivity */}
+            {/* Achievement 4: AI Velocity & Agentic Systems */}
             <div className="glass-card stat-card" style={{ padding: "2.5rem" }}>
               <div className="stat-icon-wrap" style={{ color: "var(--accent-teal)", fontSize: "3rem", marginBottom: "1.2rem" }}>
                 <i className="bx bx-bot"></i>
               </div>
               <h4 style={{ fontFamily: "var(--font-display)", fontSize: "1.85rem", fontWeight: 700, color: "var(--text-color)", marginBottom: "0.6rem" }}>
-                AI Velocity & LLMs 🤖
+                AI Velocity & Agentic Systems 🤖
               </h4>
               <p style={{ fontSize: "1.35rem", color: "var(--text-muted)", lineHeight: 1.5 }}>
-                Comfortable using GitHub Copilot and ChatGPT to accelerate development, troubleshoot issues, and elevate shipping speed.
+                Comfortable building with Agentic AI, RAG pipelines, LangGraph, and using GitHub Copilot & ChatGPT to accelerate engineering velocity.
               </p>
             </div>
           </div>
@@ -364,7 +366,7 @@ const AboutPage = () => {
             <div className="status-badge" style={{ marginBottom: "1.2rem" }}>
               <span className="pulse-ring"></span>
               <span className="pulse-dot"></span>
-              <span>{t("publications.badge") || "GeeksforGeeks Author ✍️ 61,000+ Readers"}</span>
+              <span>{t("publications.badge") || "GeeksforGeeks Author ✍️ 80,000+ Readers"}</span>
             </div>
             <h2 className="section-title">
               <span dangerouslySetInnerHTML={{ __html: t("publications.heading") || "Technical <span>Publications</span>" }} />
@@ -409,7 +411,7 @@ const AboutPage = () => {
                 Access all published technical research, mathematical computing guides, and web development documentation by Mohd Kashif.
               </p>
               <div className="pub-tags-row">
-                <span>61,000+ Reads</span>
+                <span>80,000+ Reads</span>
                 <span>Technical Writing</span>
                 <span>GFG Author</span>
               </div>
@@ -420,7 +422,7 @@ const AboutPage = () => {
                 className="btn btn-primary"
                 style={{ marginTop: "1.5rem", width: "100%" }}
               >
-                <span>View All on GFG (61K+ Reads) 🚀</span>
+                <span>View All on GFG (80K+ Reads) 🚀</span>
                 <i className="bx bx-right-arrow-alt"></i>
               </a>
             </div>

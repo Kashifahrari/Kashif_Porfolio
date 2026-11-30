@@ -1,4 +1,4 @@
-﻿import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import "../../styles/home.css";
 import { useLanguage } from "../../context/LanguageContext";
@@ -73,7 +73,7 @@ const HeroSection = () => {
           </h3>
 
           <p className="hero-desc">
-            {t("hero.description") || "Passionate Computer Science Engineer & Full-Stack Developer with 8.66 CGPA. Experienced in Java, React, Node.js, SQL, and building scalable cloud-ready web applications."}
+            {t("hero.description") || "Software Engineer at Dhira Software Labs & Full-Stack / Agentic AI Developer with 8.66 CGPA. Experienced in Agentic AI, RAG, LangGraph, React 19, TypeScript, Node.js, and enterprise-grade platforms."}
           </p>
 
           <div className="hero-cta-group">
@@ -104,15 +104,15 @@ const HeroSection = () => {
           <div className="cube-scene" id="cubeScene" ref={cubeSceneRef}>
             <div className="cube-glow"></div>
             <div className="cube" id="heroCube" ref={heroCubeRef}>
-              <div className="cube-face front"><i className="bx bxl-react"></i><span>REACT</span></div>
+              <div className="cube-face front"><i className="bx bxl-react"></i><span>REACT 19</span></div>
               <div className="cube-face back"><i className="bx bxl-nodejs"></i><span>NODE.JS</span></div>
-              <div className="cube-face right"><i className="bx bxl-java"></i><span>JAVA DSA</span></div>
-              <div className="cube-face left"><i className="bx bxl-python"></i><span>PYTHON</span></div>
-              <div className="cube-face top"><i className="bx bxl-mongodb"></i><span>MONGODB</span></div>
-              <div className="cube-face bottom"><i className="bx bxs-data"></i><span>SQL DB</span></div>
+              <div className="cube-face right"><i className="bx bx-bot"></i><span>AGENTIC AI</span></div>
+              <div className="cube-face left"><i className="bx bx-git-repo-forked"></i><span>LANGGRAPH</span></div>
+              <div className="cube-face top"><i className="bx bx-brain"></i><span>RAG & MCP</span></div>
+              <div className="cube-face bottom"><i className="bx bxs-data"></i><span>SQL & MONGO</span></div>
             </div>
-            <div className="floating-badge badge-1"><i className="bx bxl-react"></i><span>React & Node</span></div>
-            <div className="floating-badge badge-2"><i className="bx bxl-java"></i><span>Java & DSA</span></div>
+            <div className="floating-badge badge-1"><i className="bx bx-bot"></i><span>Agentic AI & RAG</span></div>
+            <div className="floating-badge badge-2"><i className="bx bxl-react"></i><span>React 19 & React Flow</span></div>
             <div className="floating-badge badge-3"><i className="bx bxs-data"></i><span>SQL & MongoDB</span></div>
           </div>
         </div>
@@ -130,7 +130,7 @@ const StatsSection = () => {
         {[
           { icon: "bx-award", color: "gold", num: t("stats.cgpa") || "8.66 CGPA (86.6%)", label: t("stats.cgpa_desc") || "Cambridge Institute of Tech" },
           { icon: "bx-briefcase-alt-2", color: "teal", num: t("stats.internships") || "Software Engineer", label: t("stats.internships_desc") || "Dhira Software Labs & SM Web Solutions" },
-          { icon: "bx-book-reader", color: "green", num: t("stats.readers") || "61,000+ Reads", label: t("stats.readers_desc") || "GeeksforGeeks Top Tech Author" },
+          { icon: "bx-book-reader", color: "green", num: t("stats.readers") || "80,000+ Reads", label: t("stats.readers_desc") || "GeeksforGeeks Top Tech Author" },
           { icon: "bx-code-block", color: "cyan", num: t("stats.projects") || "10+ Projects", label: t("stats.projects_desc") || "Full-Stack, React Flow & APIs" },
         ].map((s, i) => (
           <div key={i} className="glass-card stat-card" data-tilt>
@@ -172,7 +172,7 @@ const AboutPreview = () => {
           <h3 className="about-greeting">{t("about.greeting") || "Hi there! Glad to see you here."}</h3>
           <p className="about-bio" dangerouslySetInnerHTML={{ __html: t("about.bio") || "Hello! I am Mohd Kashif..." }} />
           <div className="skills-chips-wrapper">
-            {["⚛️ React 19 & React Flow", "💡 TypeScript & ES6+", "🚀 Node.js & Express", "🔄 TanStack Query", "☕ Java & DSA", "🎨 Tailwind CSS & SCSS", "🗄️ MySQL & MongoDB", "🤖 AI-Assisted Productivity"].map((chip) => (
+            {["🤖 Agentic AI & LangGraph", "🧠 RAG & Multi-Agent Systems", "⚛️ React 19 & React Flow", "💡 TypeScript & ES6+", "🚀 Node.js & Express", "🔄 TanStack Query", "☕ Java & DSA", "🎨 Tailwind CSS & SCSS", "🗄️ MySQL & MongoDB", "⚡ AI Velocity & LLMs"].map((chip) => (
               <span key={chip} className="skill-chip">{chip}</span>
             ))}
           </div>
@@ -187,9 +187,9 @@ const AboutPreview = () => {
 
 // ─── Projects Section ─────────────────────────────────────────────
 const PROJECTS = [
-  { key: "cba" as ProjectKey, icon: "bx-buildings", color: "#00abf0", category: "Enterprise System", title: "CBSE Aakalan (CBA Platform)", desc: "Assessment management system at Dhira Software Labs. Automated formula parsing, PDF export, TanStack Query caching & JWT auth.", tags: ["React 19", "TypeScript", "Node.js", "TanStack Query", "jsPDF"] },
-  { key: "stayease" as ProjectKey, icon: "bx-home-alt", color: "#4ecdc4", category: "Full-Stack Web App", title: "Stay Ease Rental Platform", desc: "Full-stack rental listing platform with Passport.js authentication, CRUD operations, and a modern UI.", tags: ["Node.js", "Express.js", "MongoDB", "Passport.js", "EJS"] },
-  { key: "megavlog" as ProjectKey, icon: "bx-pencil", color: "#ffd166", category: "Content Platform", title: "Mega-Vlog", desc: "Modern full-stack blogging platform powered by React and Appwrite backend with real-time data.", tags: ["React", "Appwrite", "TailwindCSS", "React Router"] },
+  { key: "cba" as ProjectKey, icon: "bx-buildings", color: "#00abf0", category: "Enterprise System", title: "CBSE Aakalan (CBA Platform)", desc: "Assessment platform at Dhira Software Labs. Dual paper creation, IRS module, RAG plagiarism audit, TanStack Query & jsPDF export.", tags: ["React 19", "TypeScript", "RAG", "TanStack Query", "jsPDF"] },
+  { key: "stayease" as ProjectKey, icon: "bx-home-alt", color: "#4ecdc4", category: "Full-Stack Web App", title: "Stay Ease Rental Platform", desc: "Full-stack rental listing platform with Passport.js authentication, CRUD operations, and a modern UI.", tags: ["Node.js", "Express.js", "MongoDB", "Passport.js", "Bootstrap 5"] },
+  { key: "megavlog" as ProjectKey, icon: "bx-pencil", color: "#ffd166", category: "Agentic AI Platform", title: "Mega-Vlog", desc: "Modern blogging platform featuring an experimental LangGraph + RAG writing assistant with streaming and output guardrails.", tags: ["React", "Agentic AI", "LangGraph", "RAG", "Appwrite"] },
   { key: "attendance" as ProjectKey, icon: "bx-user-check", color: "#10b981", category: "Management System", title: "Student Attendance System", desc: "Real-time attendance calculation engine for educational institutions built in PHP and MySQL.", tags: ["PHP", "MySQL", "HTML5", "CSS3", "JavaScript"] },
 ];
 
@@ -252,7 +252,7 @@ const ProjectsSection = () => {
 };
 
 // ─── Tech Marquee ─────────────────────────────────────────────────
-const TECH_ITEMS = ["TypeScript", "React.js", "JavaScript", "Node.js", "Java", "Python", "MongoDB", "MySQL", "HTML5 & CSS3", "Git & GitHub", "Data Structures"];
+const TECH_ITEMS = ["Agentic AI", "LangGraph", "RAG & MCP", "TypeScript", "React.js", "JavaScript", "Node.js", "Java", "Python", "MongoDB", "MySQL", "HTML5 & CSS3", "Git & GitHub", "Data Structures"];
 
 const TechMarquee = () => (
   <section className="marquee-section" aria-label="Technology stack">
@@ -272,7 +272,7 @@ const TechMarquee = () => (
 // ─── Publications ─────────────────────────────────────────────────
 const PUBS = [
   { cat: "JavaScript", stat: "12K+ Reads", title: "JavaScript Closures Deep Dive", desc: "Comprehensive guide on closures, scope chains, and practical patterns in modern JS.", tags: ["JavaScript", "ES6+", "Closures"], url: "https://www.geeksforgeeks.org/user/kashifahrari/", featured: false },
-  { cat: "JavaScript", stat: "61K+ Reads 🔥", title: "JavaScript HTML DOM Manipulation", desc: "In-depth technical guide on DOM manipulation and Event Flow architecture. Reached 61K+ global readers.", tags: ["JavaScript", "DOM", "Events", "Web APIs"], url: "https://www.geeksforgeeks.org/javascript-html-dom/", featured: true },
+  { cat: "JavaScript", stat: "80K+ Reads 🔥", title: "JavaScript HTML DOM Manipulation", desc: "In-depth technical guide on DOM manipulation and Event Flow architecture. Reached 80,000+ global readers.", tags: ["JavaScript", "DOM", "Events", "Web APIs"], url: "https://www.geeksforgeeks.org/javascript-html-dom/", featured: true },
   { cat: "React", stat: "8K+ Reads", title: "React Flow: Custom Node Editor", desc: "Building interactive node-based editors with @xyflow/react with drag, zoom and state persistence.", tags: ["React Flow", "TypeScript", "xyflow"], url: "https://www.geeksforgeeks.org/user/kashifahrari/", featured: false },
   { cat: "Node.js", stat: "5K+ Reads", title: "JWT Authentication with Express", desc: "Complete guide to JWT authentication rotation and secure middleware patterns.", tags: ["Node.js", "Express", "JWT", "Security"], url: "https://www.geeksforgeeks.org/user/kashifahrari/", featured: false },
   { cat: "DSA", stat: "4K+ Reads", title: "Graph Algorithms in Java", desc: "BFS, DFS, Dijkstra's algorithm and Dynamic Programming solutions for technical interviews.", tags: ["Java", "DSA", "Graphs", "DP"], url: "https://www.geeksforgeeks.org/user/kashifahrari/", featured: false },
@@ -282,7 +282,7 @@ const Publications = () => (
   <section className="publications-section" id="publications">
     <div className="section-header">
       <h2 className="section-title"><span>Technical <span>Authorship</span></span></h2>
-      <p className="section-subtitle">In-depth technical articles published on GeeksforGeeks reaching 61,000+ global readers.</p>
+      <p className="section-subtitle">In-depth technical articles published on GeeksforGeeks reaching 80,000+ global readers.</p>
     </div>
     <div className="publications-grid">
       {PUBS.map((p, i) => (

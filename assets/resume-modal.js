@@ -30,7 +30,7 @@
           <div class="resume-section-card">
             <h3 class="resume-section-title"><i class="bx bx-user-pin"></i> Professional Summary</h3>
             <p style="color: #cbd5e1; font-size: 1.35rem;">
-              Software Engineer at <strong>Dhira Software Labs</strong> and Computer Science graduate from <strong>Cambridge Institute of Technology (8.66 CGPA / 86.6%)</strong>. Proficient in <strong>React 19, TypeScript, React Flow, Node.js, Express, Java DSA, SQL, and MongoDB</strong>. Published technical author on GeeksforGeeks with <strong>61,000+ global readers</strong>.
+              Software Engineer & Agentic AI / Full-Stack Developer at <strong>Dhira Software Labs</strong> and Computer Science graduate from <strong>Cambridge Institute of Technology (8.66 CGPA / 86.6%, 2021 – 2025)</strong>. Proficient in <strong>Agentic AI, RAG, LangGraph, Multi-Agent Systems, React 19, TypeScript, React Flow, Node.js, Express, Java DSA, SQL, and MongoDB</strong>. Published technical author on GeeksforGeeks with <strong>80,000+ global readers</strong>.
             </p>
           </div>
 
@@ -40,26 +40,38 @@
             <div style="display: flex; flex-direction: column; gap: 1.5rem;">
               <div>
                 <div class="resume-item-header">
-                  <span class="resume-role-title">Software Engineer (Promoted from Full-Stack Intern)</span>
-                  <span class="resume-date-tag">Feb 2026 – Present</span>
+                  <span class="resume-role-title">Software Engineer (Full-Time) & Full-Stack Intern</span>
+                  <span class="resume-date-tag">Sep 2025 – Present</span>
                 </div>
-                <div class="resume-org">Dhira Software Labs • Remote (Gorakhpur, UP, India)</div>
+                <div class="resume-org">Dhira Software Labs Pvt. Ltd. • Remote (Jan 2026 – Present: Software Engineer | Sep 2025 – Dec 2025: Intern)</div>
                 <ul class="resume-bullets">
-                  <li>Architected CBSE Aakalan (CBA Platform) assessment management module with TanStack Query and automated formula parsing.</li>
-                  <li>Engineered client-side high-fidelity PDF report generation with jsPDF for official question papers and blueprints.</li>
-                  <li>Implemented JWT authentication rotation and secure RESTful middleware in Node.js & Express.</li>
+                  <li>Architected CBSE Aakalan (CBA Platform) enterprise assessment suite featuring dual-mode generation and RAG-powered plagiarism detection.</li>
+                  <li>Built Item Response Sheet (IRS) module and interactive canvas workflow rendering using React Flow and TanStack Query.</li>
+                  <li>Engineered client-side high-fidelity PDF synthesis with jsPDF and silent JWT refresh interceptors.</li>
                 </ul>
               </div>
 
               <div>
                 <div class="resume-item-header">
-                  <span class="resume-role-title">Web Developer Intern</span>
-                  <span class="resume-date-tag">Aug 2023 – Sep 2023</span>
+                  <span class="resume-role-title">Backend Developer Intern</span>
+                  <span class="resume-date-tag">Mar 2025 – Aug 2025</span>
                 </div>
-                <div class="resume-org">Rooman Technologies • Bengaluru, India</div>
+                <div class="resume-org">SM WEB SOLUTIONS PVT. LTD. • Remote</div>
                 <ul class="resume-bullets">
-                  <li>Built responsive frontend web interfaces and integrated RESTful API endpoints.</li>
-                  <li>Collaborated with senior engineers on cross-browser testing and performance optimization.</li>
+                  <li>Built and integrated RESTful APIs using Node.js and Express to power core application logic.</li>
+                  <li>Designed, benchmarked, and optimized SQL and MongoDB queries to enhance database execution speed.</li>
+                  <li>Executed full CRUD operations and data modeling across relational (MySQL) and non-relational databases.</li>
+                </ul>
+              </div>
+
+              <div>
+                <div class="resume-item-header">
+                  <span class="resume-role-title">Technical Content Writer & Intern</span>
+                  <span class="resume-date-tag">2024 (3-Month Internship)</span>
+                </div>
+                <div class="resume-org">GeeksforGeeks • Remote</div>
+                <ul class="resume-bullets">
+                  <li>Authored in-depth technical tutorials covering DOM architecture, statistics, and graph algorithms reaching 80,000+ global readers.</li>
                 </ul>
               </div>
             </div>
@@ -70,11 +82,11 @@
             <h3 class="resume-section-title"><i class="bx bx-graduation"></i> Education</h3>
             <div class="resume-item-header">
               <span class="resume-role-title">Bachelor of Engineering in Computer Science & Engineering</span>
-              <span class="resume-date-tag">2020 – 2024</span>
+              <span class="resume-date-tag">2021 – 2025</span>
             </div>
-            <div class="resume-org">Cambridge Institute of Technology • VTU</div>
+            <div class="resume-org">Cambridge Institute of Technology, Bangalore • VTU</div>
             <p style="color: #cbd5e1; font-size: 1.35rem;">
-              <strong>Cumulative CGPA: 8.66 / 10.0 (86.6% Distinction)</strong> • Relevant Coursework: Data Structures & Algorithms, Database Management Systems, Computer Networks, Operating Systems.
+              <strong>Cumulative CGPA: 8.66 / 10.0 (86.6% Distinction)</strong> • Relevant Coursework: Data Structures & Algorithms, OOPs, Database Management Systems (DBMS), Operating Systems, Computer Networks.
             </p>
           </div>
 
@@ -82,6 +94,14 @@
           <div class="resume-section-card">
             <h3 class="resume-section-title"><i class="bx bx-code-alt"></i> Technical Competencies</h3>
             <div class="resume-skills-cloud">
+              <span class="resume-skill-pill" style="border-color: #00abf0; color: #38bdf8;">Agentic AI</span>
+              <span class="resume-skill-pill" style="border-color: #00abf0; color: #38bdf8;">RAG</span>
+              <span class="resume-skill-pill" style="border-color: #00abf0; color: #38bdf8;">LangGraph</span>
+              <span class="resume-skill-pill" style="border-color: #00abf0; color: #38bdf8;">Multi-Agent Systems</span>
+              <span class="resume-skill-pill" style="border-color: #00abf0; color: #38bdf8;">ReAct Pattern</span>
+              <span class="resume-skill-pill" style="border-color: #00abf0; color: #38bdf8;">Prompt Engineering</span>
+              <span class="resume-skill-pill" style="border-color: #00abf0; color: #38bdf8;">MCP</span>
+              <span class="resume-skill-pill" style="border-color: #00abf0; color: #38bdf8;">Guardrails</span>
               <span class="resume-skill-pill">React 19</span>
               <span class="resume-skill-pill">TypeScript</span>
               <span class="resume-skill-pill">React Flow</span>

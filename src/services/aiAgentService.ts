@@ -13,13 +13,13 @@ export interface StreamOptions {
 
 // Comprehensive Portfolio Grounding Knowledge
 const KASHIF_KNOWLEDGE = {
-  about: `Mohd Kashif Ahrari is a Software Engineer at Dhira Software Labs (promoted from Full-Stack Intern).
-• Education: B.E in Computer Science & Engineering from Cambridge Institute of Technology (8.66 CGPA / 86.6%)
-• Published Technical Author on GeeksforGeeks with 61,000+ global readers.
-• Specialization: React 19, TypeScript, React Flow (@xyflow/react), TanStack Query, Node.js, Express, Java (DSA), MongoDB, and SQL.`,
+  about: `Mohd Kashif Ahrari is a Software Engineer & Agentic AI / Full-Stack Developer at Dhira Software Labs (promoted from Full-Stack Intern).
+• Education: B.E in Computer Science & Engineering from Cambridge Institute of Technology (8.66 CGPA / 86.6%, 2021 – 2025)
+• Published Technical Author on GeeksforGeeks with 80,000+ global readers.
+• Specialization: Agentic AI, RAG, LangGraph, Multi-Agent Systems, React 19, TypeScript, React Flow (@xyflow/react), TanStack Query, Node.js, Express, Java (DSA), MongoDB, and MySQL.`,
 
-  articles: `Mohd Kashif Ahrari is a published Technical Author on GeeksforGeeks with 61,000+ readers across in-depth guides:
-1. "JavaScript HTML DOM Manipulation & Architecture" (61K+ Reads 🔥) — Comprehensive guide on Event Flow, Capturing, Bubbling, and DOM Web APIs. (https://www.geeksforgeeks.org/javascript-html-dom/)
+  articles: `Mohd Kashif Ahrari is a published Technical Author on GeeksforGeeks with 80,000+ readers across in-depth guides:
+1. "JavaScript HTML DOM Manipulation & Architecture" (80K+ Reads 🔥) — Comprehensive guide on Event Flow, Capturing, Bubbling, and DOM Web APIs. (https://www.geeksforgeeks.org/javascript-html-dom/)
 2. "Chi-Square (Χ²) Test in Statistics" — In-depth guide to goodness-of-fit, test of independence, and mathematical computing.
 3. "Fundamentals of Graph Theory" — Vertices, edges, planar graphs, Eulerian/Hamiltonian cycles, and graph algorithms.
 4. "Estimation in Statistical Inference" — Point estimation vs confidence intervals and Maximum Likelihood Estimation (MLE).
@@ -30,28 +30,34 @@ const KASHIF_KNOWLEDGE = {
 GFG Author Profile: https://www.geeksforgeeks.org/profile/mohd_kashif_ahrari?tab=articles&page=1`,
 
   projects: `Featured Production Projects engineered by Kashif:
-1. CBSE Aakalan (CBA Platform) — Assessment management system for CBSE at Dhira Software Labs built with React 19, TypeScript, TanStack Query, and client-side dynamic PDF generation.
-2. Stay Ease Rental Platform — Full-stack rental web app with Passport.js authentication, MongoDB, and full CRUD listings.
-3. Mega-Vlog — Modern blogging platform powered by React 19, Appwrite backend-as-a-service, and responsive UI.
+1. CBSE Aakalan (CBA Platform) — Enterprise assessment platform for CBSE at Dhira Software Labs built with React 19, TypeScript, RAG, Node.js, TanStack Query, Tiptap, Vitest, and jsPDF. Features dual-mode paper creation, Item Response Sheet (IRS) module, and RAG-powered plagiarism detection.
+2. Mega-Vlog — Full-stack blogging platform powered by React, Tailwind CSS, Appwrite, and an experimental AI-powered writing assistant using RAG + LangGraph with streaming responses and output guardrails.
+3. Stay Ease Rental Platform — Full-stack rental web app with Passport.js authentication, MongoDB, and full CRUD listings.
 4. Student Attendance Management System — Real-time attendance calculation and reporting engine in PHP & MySQL.`,
 
   skills: `Core Technical Competencies:
-• Languages: JavaScript (ES6+), TypeScript, Java, Python, SQL, HTML5, CSS3/SCSS
-• Frontend: React 19, React Flow (@xyflow/react), TanStack Query, Vite, Tailwind CSS, Bootstrap 5
+• AI / GenAI Engineering: Agentic AI, RAG (Retrieval-Augmented Generation), LangGraph, Multi-Agent Systems, ReAct Pattern, Prompt Engineering, Streaming Responses, Tokenization, MCP (Model Context Protocol), Eval, Observability, Guardrails
+• Languages: Java (DSA & OOP), JavaScript (ES6+), TypeScript, Python, SQL, HTML5, CSS3/SCSS
+• Frontend: React 19, React Flow (@xyflow/react), TanStack Query, Vite, Tailwind CSS, Bootstrap 5, Material-UI
 • Backend & APIs: Node.js, Express.js, RESTful APIs, JWT Auth, Passport.js, Appwrite
-• Databases: MongoDB, MySQL, PostgreSQL
-• Tools & DevOps: Git, GitHub, Postman, jsPDF, Webpack, Vercel, VS Code
-• DSA & Problem Solving: 5-Star Problem Solving & React on HackerRank, LeetCode (Graph theory, Dijkstra, BFS/DFS, DP).`,
+• Databases: MongoDB, MySQL
+• Currently Exploring: LLM Core Architectures, Multi-agent Orchestration, ARC-AGI Benchmarking Evaluation
+• AI-Assisted Productivity: Comfortable using ChatGPT and GitHub Copilot to accelerate shipping velocity without compromising core code quality.`,
 
   experience: `Professional Experience:
-1. Software Engineer @ Dhira Software Labs (Feb 2026 – Present)
-   - Promoted from Full-Stack Intern to full-time Software Engineer.
-   - Engineered CBSE Aakalan platform with TanStack Query and client-side PDF generation.
-   - Implemented JWT authentication rotation and secure RESTful middleware.
-2. Backend Intern @ SM Web Solutions (Oct 2024 – Nov 2024)
-   - Built RESTful APIs with Express.js and MySQL; optimized slow DB queries by 40%.
-3. Technical Content Writer @ GeeksforGeeks (May 2024 – Present)
-   - Published in-depth technical guides reaching 61,000+ global readers.`,
+1. Dhira Software Labs Pvt. Ltd. (Sep 2025 – Present)
+   • Software Engineer (Full-time): Jan 2026 – Present
+     - Fast-tracked to Software Engineer role following a high-impact internship performance.
+     - Built scalable full-stack applications with React frontend architectures and Node.js microservices.
+     - Architected interactive canvas frontend modules utilizing React Flow for complex workflow rendering.
+   • Full Stack Intern: Sep 2025 – Dec 2025
+     - Engineered custom canvas components using React Flow and integrated responsive design systems.
+2. SM WEB SOLUTIONS PVT. LTD. (Remote) (Mar 2025 – Aug 2025)
+   • Backend Developer Intern
+     - Built and integrated RESTful APIs using Node.js and Express to power core application logic.
+     - Designed, benchmarked, and optimized SQL and MongoDB queries to enhance database execution speed.
+     - Executed full CRUD operations and data modeling across MySQL and MongoDB.
+3. Published Technical Author & Intern — GeeksforGeeks (80,000+ readers).`,
 
   education: `Educational Qualifications:
 • B.E in Computer Science & Engineering (2021 – 2025)
@@ -60,32 +66,29 @@ GFG Author Profile: https://www.geeksforgeeks.org/profile/mohd_kashif_ahrari?tab
 • Focus Areas: Data Structures & Algorithms, Database Management Systems, Computer Networks, Operating Systems, Web Technologies.`,
 
   certs: `Verified Certifications & Credentials:
-1. IBM - API Development
+1. IBM - API Development & Backend Architecture
 2. Rooman Technologies - Web Developer Internship
 3. SM Web Solutions - Backend Intern Certificate
-4. IIT Allahabad - Web Development
-5. GeeksforGeeks - Content Writer Intern
-6. NIPAM - IPR & Blockchain
-7. NPTEL - Python Programming
-8. Cisco - Cybersecurity Essentials
-9. HackerRank - React.js (5-Star)
-10. HackerRank - Problem Solving
-11. Dhira Software Labs - Software Engineer Promotion
-12. HackerRank - JavaScript & SQL`,
+4. GeeksforGeeks - Technical Content Writing Internship (80,000+ Readers)
+5. IIT Allahabad - Android App Development & Blockchain Foundations
+6. NIPAM (Govt of India) - Intellectual Property Rights & Patents
+7. DSCI - Cyber Security Awareness
+8. HackerRank - Problem Solving & React.js (5-Star)`,
 
   contact: `Contact & Collaboration Details:
 • Email: ahrarikashif@gmail.com
 • Phone / WhatsApp: +91 79052 91957 (https://wa.me/917905291957)
 • LinkedIn: https://www.linkedin.com/in/mohd-kashif-9096a4227
 • GeeksforGeeks: https://www.geeksforgeeks.org/profile/mohd_kashif_ahrari?tab=articles&page=1
-• GitHub: https://github.com/mohd-kashif-ahrari`,
+• GitHub: https://github.com/Kashifahrari`,
 
   hire: `Why Hire Mohd Kashif Ahrari?
-1. Production Proven: Fast-tracked promotion to Software Engineer at Dhira Software Labs delivering real enterprise applications (CBSE Aakalan).
-2. Deep Technical Knowledge: 61K+ global readers on GeeksforGeeks, demonstrating clear architectural thinking and communication.
-3. Modern Stack: React 19, TypeScript, React Flow, Node.js, Express, TanStack Query, and robust SQL/NoSQL databases.
-4. Fast Learner & Problem Solver: 8.66 CGPA, 5-Star HackerRank in React and Problem Solving.
-5. Immediate Availability: Open for full-time roles & engineering collaborations!
+1. Agentic AI & RAG Engineering: Practical hands-on experience building RAG-powered plagiarism auditing in CBSE Aakalan and LangGraph AI writing assistants with streaming and output guardrails in Mega-Vlog.
+2. Production Proven: Fast-tracked promotion to Software Engineer at Dhira Software Labs delivering real enterprise applications.
+3. Deep Technical Knowledge: 80K+ global readers on GeeksforGeeks, demonstrating clear architectural thinking and communication.
+4. Modern Full Stack: React 19, TypeScript, React Flow, Node.js, Express, TanStack Query, and robust SQL/NoSQL databases.
+5. Fast Learner & Problem Solver: 8.66 CGPA, Java DSA problem solving, and disciplined engineering fundamentals.
+6. Immediate Availability: Open for full-time roles & engineering collaborations!
 Contact directly: ahrarikashif@gmail.com | +91 79052 91957`,
 };
 
@@ -284,7 +287,32 @@ async function streamLocalFallback(
   const p = prompt.toLowerCase();
   let response = "";
 
+  // Guardrail Scope Filter: Reject irrelevant personal inquiries
   if (
+    p.includes("married") ||
+    p.includes("wife") ||
+    p.includes("dating") ||
+    p.includes("girlfriend") ||
+    p.includes("kids") ||
+    p.includes("religion") ||
+    p.includes("politics") ||
+    p.includes("gossip")
+  ) {
+    response = `[GUARDRAIL] This query is out of scope. I am programmed to discuss Kashif's technical background, projects, experience, and career opportunities.`;
+  } else if (
+    p.includes("agentic") ||
+    p.includes("agent") ||
+    p.includes("rag") ||
+    p.includes("langgraph") ||
+    p.includes("genai") ||
+    p.includes("multi-agent") ||
+    p.includes("react pattern") ||
+    p.includes("mcp") ||
+    p.includes("guardrail") ||
+    p.includes("token")
+  ) {
+    response = `🤖 **Agentic AI & GenAI Engineering Expertise:**\n\nMohd Kashif specializes in resilient, production-grade Agentic and Generative AI systems:\n\n• **Agentic AI & Orchestration:** LangGraph state graphs, multi-agent systems, and the ReAct (Reason + Act) pattern.\n• **RAG (Retrieval-Augmented Generation):** Built RAG-powered plagiarism auditing in CBSE Aakalan and an experimental AI writing assistant in Mega-Vlog.\n• **Streaming & Safety Guardrails:** Token streaming pipelines, output guardrails, and tokenization budget optimization.\n• **Standards & Evaluation:** Model Context Protocol (MCP), LLM evaluation frameworks, and observability tracing.\n• **Currently Exploring:** LLM core architectures, multi-agent autonomous orchestration, and ARC-AGI benchmarking.`;
+  } else if (
     p.includes("article") ||
     p.includes("wrote") ||
     p.includes("write") ||
@@ -297,7 +325,7 @@ async function streamLocalFallback(
     p.includes("chi-square") ||
     p.includes("graph theory")
   ) {
-    response = `✍️ **GeeksforGeeks Technical Publications & Articles**\n\nMohd Kashif Ahrari has published multiple high-impact technical articles on GeeksforGeeks reaching **over 61,000+ readers**:\n\n1. **"JavaScript HTML DOM Manipulation & Architecture"** (61K+ Reads 🔥)\n   • Detailed guide covering Event Bubbling, Event Capturing, and optimal DOM Web API rendering patterns.\n   • Link: [Read on GeeksforGeeks](https://www.geeksforgeeks.org/javascript-html-dom/)\n\n2. **"Chi-Square (Χ²) Test in Statistics"**\n   • In-depth mathematical statistics guide on Goodness-of-Fit and hypothesis testing.\n\n3. **"Fundamentals of Graph Theory"**\n   • Comprehensive breakdown of graph traversal (BFS, DFS), Dijkstra's shortest path, Eulerian cycles, and tree structures.\n\n4. **"JavaScript Closures Deep Dive"** (12K+ Reads)\n   • Explaining execution contexts, lexical scoping, and memory management.\n\n5. **"React Flow: Custom Node Editor"** (8K+ Reads)\n   • Building interactive node editors with state persistence in @xyflow/react.\n\n👉 *View his complete author portfolio:* [geeksforgeeks.org/profile/mohd_kashif_ahrari](https://www.geeksforgeeks.org/profile/mohd_kashif_ahrari?tab=articles&page=1)`;
+    response = `✍️ **GeeksforGeeks Technical Publications & Articles**\n\nMohd Kashif Ahrari has published multiple high-impact technical articles on GeeksforGeeks reaching **over 80,000+ readers**:\n\n1. **"JavaScript HTML DOM Manipulation & Architecture"** (80K+ Reads 🔥)\n   • Detailed guide covering Event Bubbling, Event Capturing, and optimal DOM Web API rendering patterns.\n   • Link: [Read on GeeksforGeeks](https://www.geeksforgeeks.org/javascript-html-dom/)\n\n2. **"Chi-Square (Χ²) Test in Statistics"**\n   • In-depth mathematical statistics guide on Goodness-of-Fit and hypothesis testing.\n\n3. **"Fundamentals of Graph Theory"**\n   • Comprehensive breakdown of graph traversal (BFS, DFS), Dijkstra's shortest path, Eulerian cycles, and tree structures.\n\n4. **"JavaScript Closures Deep Dive"** (12K+ Reads)\n   • Explaining execution contexts, lexical scoping, and memory management.\n\n5. **"React Flow: Custom Node Editor"** (8K+ Reads)\n   • Building interactive node editors with state persistence in @xyflow/react.\n\n👉 *View his complete author portfolio:* [geeksforgeeks.org/profile/mohd_kashif_ahrari](https://www.geeksforgeeks.org/profile/mohd_kashif_ahrari?tab=articles&page=1)`;
   } else if (
     p.includes("why hire") ||
     p.includes("hire") ||
@@ -317,7 +345,7 @@ async function streamLocalFallback(
     p.includes("attendance") ||
     p.includes("build")
   ) {
-    response = `🚀 **Featured Production Projects Engineered by Kashif:**\n\n${KASHIF_KNOWLEDGE.projects}\n\n*Tip: You can ask me for a deeper architectural breakdown of any project (e.g. CBSE Aakalan)!*`;
+    response = `🚀 **Featured Production Projects Engineered by Kashif:**\n\n${KASHIF_KNOWLEDGE.projects}\n\n*Tip: You can ask me for a deeper architectural breakdown of any project (e.g. CBSE Aakalan with RAG plagiarism audit or Mega-Vlog with LangGraph AI assistant)!*`;
   } else if (
     p.includes("skill") ||
     p.includes("stack") ||
@@ -379,9 +407,9 @@ async function streamLocalFallback(
     p.includes("hello") ||
     p.includes("hi")
   ) {
-    response = `👋 **Hello! I'm Kashif's Interactive Portfolio AI Assistant.**\n\n${KASHIF_KNOWLEDGE.about}\n\nAsk me anything about his projects, technical stack, GeeksforGeeks articles, or why you should hire him!`;
+    response = `👋 **Hello! I'm Kashif's Interactive Portfolio AI Assistant.**\n\n${KASHIF_KNOWLEDGE.about}\n\nAsk me anything about his Agentic AI projects, technical stack, GeeksforGeeks articles, or why you should hire him!`;
   } else {
-    response = `🤖 **Mohd Kashif Ahrari — Software Engineer**\n\nRegarding: *"${prompt}"*\n\n• **Current Role:** Software Engineer at Dhira Software Labs (React 19, TypeScript, TanStack Query, Node.js)\n• **Author:** 61,000+ reads on GeeksforGeeks covering DOM architecture & JavaScript\n• **Key Projects:** CBSE Aakalan Assessment Platform, Stay Ease, Mega-Vlog\n\n💡 *Try asking:*\n• \`ai what articles has he written?\`\n• \`ai tell me about the CBSE Aakalan architecture\`\n• \`ai why hire Kashif?\`\n• \`ai what are his top technical skills?\``;
+    response = `🤖 **Mohd Kashif Ahrari — Software Engineer & Agentic AI Developer**\n\nRegarding: *"${prompt}"*\n\n• **Current Role:** Software Engineer at Dhira Software Labs (React 19, TypeScript, TanStack Query, Node.js)\n• **Agentic AI:** RAG architectures, LangGraph orchestration, multi-agent systems, and output guardrails\n• **Author:** 80,000+ reads on GeeksforGeeks covering DOM architecture & JavaScript\n• **Key Projects:** CBSE Aakalan (with RAG plagiarism detection), Mega-Vlog (with LangGraph AI writing assistant)\n\n💡 *Try asking:*\n• \`ai what is your experience with Agentic AI and LangGraph?\`\n• \`ai tell me about the CBSE Aakalan architecture\`\n• \`ai why hire Kashif?\`\n• \`ai what are your technical skills?\``;
   }
 
   let accumulated = "";

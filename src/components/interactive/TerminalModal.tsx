@@ -21,31 +21,34 @@ const COMMANDS: Record<string, string> = {
   <span class="t-badge">clear</span>         - Clear the terminal screen
   <span class="t-badge">abort</span>         - Stop current AI streaming response (or Ctrl+C)
   <span class="t-badge">exit</span>          - Close the CLI window`,
-  about: `<strong>Mohd Kashif Ahrari</strong> — Software Engineer &amp; Full-Stack Developer
+  about: `<strong>Mohd Kashif Ahrari</strong> — Software Engineer &amp; Agentic AI / Full-Stack Developer
 • <strong>Current Role:</strong> Software Engineer at Dhira Software Labs (promoted from Full-Stack Intern)
-• <strong>Education:</strong> B.E in Computer Science &amp; Engineering from Cambridge Institute of Technology (8.66 CGPA / 86.6%)
-• <strong>Author:</strong> Published Technical Author on GeeksforGeeks with <strong>61,000+ readers</strong>
-• <strong>Specialization:</strong> React 19, TypeScript, React Flow, Node.js, Express, Java (DSA), SQL &amp; MongoDB`,
+• <strong>Education:</strong> B.E in Computer Science &amp; Engineering from Cambridge Institute of Technology (8.66 CGPA / 86.6%, 2021 – 2025)
+• <strong>Author:</strong> Published Technical Author on GeeksforGeeks with <strong>80,000+ readers</strong>
+• <strong>Specialization:</strong> Agentic AI, RAG, LangGraph, React 19, TypeScript, React Flow, Node.js, Express, Java (DSA), SQL &amp; MongoDB`,
   skills: `<strong>Core Technical Stack:</strong>
-  • <strong>Languages:</strong> JavaScript (ES6+), TypeScript, Java, Python, SQL, HTML5, CSS3/SCSS
-  • <strong>Frontend:</strong> React 19, React Flow (@xyflow/react), TanStack Query, Vite, Tailwind CSS, Bootstrap 5
+  • <strong>AI / GenAI:</strong> Agentic AI, RAG, LangGraph, Multi-Agent Systems, ReAct Pattern, Prompt Engineering, Streaming Responses, Tokenization, MCP, Eval, Observability, Guardrails
+  • <strong>Languages:</strong> Java (DSA), JavaScript (ES6+), TypeScript, Python, SQL, HTML5, CSS3/SCSS
+  • <strong>Frontend:</strong> React 19, React Flow (@xyflow/react), TanStack Query, Vite, Tailwind CSS, Bootstrap 5, Material-UI
   • <strong>Backend &amp; APIs:</strong> Node.js, Express.js, RESTful APIs, JWT Auth, Passport.js, Appwrite
-  • <strong>Databases:</strong> MongoDB, MySQL, PostgreSQL
-  • <strong>Tools &amp; DevOps:</strong> Git, GitHub, Postman, jsPDF, Webpack, Vercel, VS Code`,
+  • <strong>Databases:</strong> MongoDB, MySQL
+  • <strong>Tools &amp; DevOps:</strong> Git, GitHub, Postman, jsPDF, Webpack, Vercel, VS Code
+  • <strong>Currently Exploring:</strong> LLM Core Architectures, Multi-agent Orchestration, ARC-AGI Benchmarking Evaluation`,
   projects: `<strong>Featured Production Projects:</strong>
-  1. <strong>CBSE Aakalan (CBA Platform)</strong> — Assessment management system for CBSE at Dhira Software Labs.
-  2. <strong>Stay Ease Rental Platform</strong> — Full-stack rental web app with Passport.js authentication &amp; CRUD listings.
-  3. <strong>Mega-Vlog</strong> — Modern blogging platform powered by React &amp; Appwrite backend.
+  1. <strong>CBSE Aakalan (CBA Platform)</strong> — Assessment management system with RAG-powered plagiarism auditing, automated paper generation &amp; IRS module.
+  2. <strong>Mega-Vlog</strong> — Blogging platform featuring an experimental AI-powered writing assistant using RAG + LangGraph with streaming &amp; output guardrails.
+  3. <strong>Stay Ease Rental Platform</strong> — Full-stack rental web app with Passport.js authentication &amp; CRUD listings.
   4. <strong>Student Attendance Management System</strong> — Real-time attendance calculation engine in PHP &amp; MySQL.`,
   experience: `<strong>Professional Experience:</strong>
-  • <strong>Software Engineer</strong> @ Dhira Software Labs (Feb 2026 – Present)
-    - Promoted from Full-Stack Intern to full-time Software Engineer.
-    - Engineered CBSE Aakalan platform with TanStack Query and client-side PDF generation.
-    - Implemented JWT authentication rotation and secure RESTful middleware.
-  • <strong>Backend Intern</strong> @ SM Web Solutions (Oct 2024 – Nov 2024)
-    - Built RESTful APIs with Express.js and MySQL; optimized slow DB queries by 40%.
-  • <strong>Technical Content Writer</strong> @ GeeksforGeeks (May 2024 – Present)
-    - Published 10+ in-depth technical articles reaching 61,000+ global readers.`,
+  • <strong>Software Engineer</strong> @ Dhira Software Labs (Jan 2026 – Present)
+    - Fast-tracked following high-impact internship performance.
+    - Architected CBSE Aakalan platform with RAG plagiarism detection, TanStack Query, and client-side PDF generation.
+  • <strong>Full Stack Intern</strong> @ Dhira Software Labs (Sep 2025 – Dec 2025)
+    - Built responsive full-stack applications and engineered custom React Flow canvas components.
+  • <strong>Backend Developer Intern</strong> @ SM Web Solutions (Remote) (Mar 2025 – Aug 2025)
+    - Built RESTful APIs using Node.js &amp; Express; optimized SQL and MongoDB database queries.
+  • <strong>Technical Author &amp; Intern</strong> @ GeeksforGeeks (80,000+ Global Readers)
+    - Published high-impact technical articles covering DOM architecture, graph theory, and statistics.`,
   certs: `<strong>15+ Verified Credentials:</strong>
   1. IBM - API Development
   2. Rooman Technologies - Web Developer Internship

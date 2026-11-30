@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect, useCallback } from "react";
+import React, { useState, useEffect, useCallback } from "react";
 import { Link } from "react-router-dom";
 import "../../styles/progress.css";
 import { useLanguage } from "../../context/LanguageContext";
@@ -220,7 +220,7 @@ const ProgressPage = () => {
             <div className="glass-card stat-card">
               <div className="stat-icon-wrap ratings"><i className="bx bx-award"></i></div>
               <div className="stat-content">
-                <h3 className="stat-val">61K+ Reads</h3>
+                <h3 className="stat-val">80K+ Reads</h3>
                 <p className="stat-label">Authorship Influence</p>
               </div>
             </div>

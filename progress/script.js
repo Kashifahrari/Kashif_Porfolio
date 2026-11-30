@@ -67,11 +67,11 @@ const DEFAULT_LOGS = [
     date: "2026-08-14",
     category: "learning",
     categoryLabel: "Research & Notes 📚",
-    title: "Published Technical Article on GeeksforGeeks (Surpassed 61,000+ Readers)",
+    title: "Published Technical Article on GeeksforGeeks (Surpassed 80,000+ Readers)",
     highlights: [
       "Published in-depth technical guide on JavaScript HTML DOM manipulation and Event Flow architecture.",
-      "Article reached 61,000+ global readers with high community engagement.",
-      "Explored AI productivity workflows with GitHub Copilot and LLM prompt engineering."
+      "Article reached 80,000+ global readers with high community engagement.",
+      "Explored Agentic AI, RAG pipelines, and productivity workflows with GitHub Copilot and LLM prompt engineering."
     ],
     tech: ["GeeksforGeeks", "Technical Authoring", "JavaScript", "AI Velocity"],
     link: "https://www.geeksforgeeks.org/javascript-html-dom/"
