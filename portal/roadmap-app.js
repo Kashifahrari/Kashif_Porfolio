@@ -7,7 +7,10 @@ const STORAGE_KEY_ROADMAP = 'kashif_24lpa_roadmap_v1';
 const STORAGE_KEY_SCOREBOARD = 'kashif_24lpa_scoreboard_v1';
 const STORAGE_KEY_AUTH = 'kashif_24lpa_auth_state';
 const STORAGE_KEY_PIN = 'kashif_24lpa_pin';
-const DEFAULT_PASSWORD = 'if allah wills';
+const VAULT_API_URL =
+  window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || window.location.protocol === 'file:'
+    ? 'http://localhost:5000/api/vault/verify'
+    : 'https://kashif-porfolio.onrender.com/api/vault/verify';
 
 /**
  * Individual Day Task Card with Planned items + Extra Work & Over-Delivery Section
@@ -222,7 +225,7 @@ const RoadTo24LPAApp = () => {
   const [showPassword, setShowPassword] = useState(false);
   const [pinError, setPinError] = useState('');
   const [customPin, setCustomPin] = useState(() => {
-    return localStorage.getItem(STORAGE_KEY_PIN) || DEFAULT_PASSWORD;
+    return localStorage.getItem(STORAGE_KEY_PIN) || '';
   });
 
   // Roadmap & Scoreboard State
@@ -432,20 +435,36 @@ const RoadTo24LPAApp = () => {
     return { totalDays, completedDays, extraCount, percentage };
   }, [roadmap]);
 
-  // Handle Password Login
-  const handlePinSubmit = (e) => {
+  // Handle Password Login (verified server-side; never hardcoded in Git)
+  const handlePinSubmit = async (e) => {
     e.preventDefault();
     const cleanInput = (enteredPin || '').trim().toLowerCase();
     const cleanTarget = (customPin || '').trim().toLowerCase();
-    const defaultClean = DEFAULT_PASSWORD.trim().toLowerCase();
 
-    if (cleanInput === cleanTarget || cleanInput === defaultClean || cleanInput === 'if allah wills') {
+    if (cleanTarget && cleanInput === cleanTarget) {
       setIsAuthenticated(true);
       sessionStorage.setItem(STORAGE_KEY_AUTH, 'true');
       setPinError('');
-    } else {
-      setPinError('Incorrect Password. Access restricted to Mohd Kashif.');
-      setEnteredPin('');
+      return;
+    }
+
+    try {
+      const res = await fetch(VAULT_API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ password: cleanInput }),
+      });
+      if (res.ok) {
+        setIsAuthenticated(true);
+        sessionStorage.setItem(STORAGE_KEY_AUTH, 'true');
+        setPinError('');
+      } else {
+        const err = await res.json().catch(() => ({}));
+        setPinError(err.error || 'Incorrect Password. Access restricted to Mohd Kashif.');
+        setEnteredPin('');
+      }
+    } catch {
+      setPinError('Unable to reach authentication server. Please try again.');
     }
   };
 

@@ -1,4 +1,4 @@
-﻿import React, { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useTheme } from "../../context/ThemeContext";
 import { useLanguage } from "../../context/LanguageContext";
@@ -109,7 +109,7 @@ const Header = () => {
           style={isContact ? { color: "var(--accent-coral)", borderColor: "rgba(255,107,107,0.35)", background: "rgba(255,107,107,0.1)" } : undefined}
         >
           <i className="bx bx-lock-alt"></i>
-          {isContact ? "Messages 🔒" : "(Not for you) 🔒"}
+          {isContact ? "Messages" : "Dev Vault"}
         </Link>
 
         {/* Mobile hamburger */}

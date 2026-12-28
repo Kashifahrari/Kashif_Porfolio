@@ -14,6 +14,7 @@ Tests:
 ==============================================================================
 """
 
+import os
 import unittest
 from types import SimpleNamespace
 from unittest.mock import patch
@@ -170,6 +171,20 @@ class GuardrailBehavioralTests(unittest.TestCase):
             self.assertEqual(resp.status_code, 200)
             self.assertIn(b"[GUARDRAIL]", resp.data)
             self.assertIn(b"fail-closed", resp.data)
+
+
+    def test_vault_verify_endpoint(self):
+        # Fail-closed when VAULT_PASSWORD is not configured
+        with patch.dict(os.environ, {"VAULT_PASSWORD": ""}):
+            r_unconfigured = self.client.post("/api/vault/verify", json={"password": "test"})
+            self.assertEqual(r_unconfigured.status_code, 503)
+
+        with patch.dict(os.environ, {"VAULT_PASSWORD": "my-secret-passphrase"}):
+            r_wrong = self.client.post("/api/vault/verify", json={"password": "wrong"})
+            self.assertEqual(r_wrong.status_code, 401)
+            r_ok = self.client.post("/api/vault/verify", json={"password": "My-Secret-Passphrase"})
+            self.assertEqual(r_ok.status_code, 200)
+            self.assertTrue(r_ok.get_json()["authenticated"])
 
 
 if __name__ == "__main__":

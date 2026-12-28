@@ -11,6 +11,7 @@ Features:
 ==============================================================================
 """
 
+import hmac
 import json
 import logging
 import os
@@ -317,6 +318,27 @@ def guardrail_stats():
         "latency_ms": {"avg": avg, "p95": p95},
         "agbom": AGBOM_INVENTORY,
     })
+
+
+@app.route('/api/vault/verify', methods=['POST'])
+def verify_vault_password():
+    """Verify Vault password server-side using constant-time comparison (rate-limited)."""
+    client_ip = request.headers.get("X-Forwarded-For", request.remote_addr or "unknown").split(",")[0].strip()
+    if is_rate_limited(client_ip):
+        return jsonify({"error": "Too many attempts. Please wait a moment."}), 429
+
+    configured_pw = os.environ.get("VAULT_PASSWORD", "").strip().lower()
+    if not configured_pw:
+        return jsonify({"error": "Vault password is not configured on server."}), 503
+
+    data = request.get_json(silent=True) or {}
+    candidate = data.get("password", "")
+    if not isinstance(candidate, str) or not candidate.strip():
+        return jsonify({"error": "Password is required."}), 400
+
+    if hmac.compare_digest(candidate.strip().lower(), configured_pw):
+        return jsonify({"authenticated": True}), 200
+    return jsonify({"authenticated": False, "error": "Incorrect Password. Access restricted."}), 401
 
 
 @app.route('/api/chat', methods=['POST'])
