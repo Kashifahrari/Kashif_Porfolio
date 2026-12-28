@@ -30,10 +30,12 @@ const KASHIF_KNOWLEDGE = {
 GFG Author Profile: https://www.geeksforgeeks.org/profile/mohd_kashif_ahrari?tab=articles&page=1`,
 
   projects: `Featured Production Projects engineered by Kashif:
-1. CBSE Aakalan (CBA Platform) — Enterprise assessment platform for CBSE at Dhira Software Labs built with React 19, TypeScript, RAG, Node.js, TanStack Query, Tiptap, Vitest, and jsPDF. Features dual-mode paper creation, Item Response Sheet (IRS) module, and RAG-powered plagiarism detection.
-2. Mega-Vlog — Full-stack blogging platform powered by React, Tailwind CSS, Appwrite, and an experimental AI-powered writing assistant using RAG + LangGraph with streaming responses and output guardrails.
-3. Stay Ease Rental Platform — Full-stack rental web app with Passport.js authentication, MongoDB, and full CRUD listings.
-4. Student Attendance Management System — Real-time attendance calculation and reporting engine in PHP & MySQL.`,
+1. National Testing Agency (NTA) Candidate Portal — Modular exam portal (JEE, NEET, CUET, UGC-NET, CSIR-NET) built with React 19, TypeScript, Vite (SSR, 175+ pre-rendered routes), TanStack Query, and SCSS. Features WCAG 2.1 AA / GIGW 3.0 accessibility (49 Vitest + axe-core test suites), 13-language localization (incl. RTL Urdu), Sarvam AI translation, and Ask NTA streaming assistance.
+2. Akashic (Dhira Software Labs) — Interactive React Flow canvas modules for visual ETL data pipeline construction, unstructured document processing, and data lineage/governance workflows.
+3. CBSE Aakalan (CBA Platform) — Enterprise assessment platform for CBSE at Dhira Software Labs built with React 19, TypeScript, RAG, Node.js, TanStack Query, Tiptap, Vitest, and jsPDF. Features dual-mode paper creation, Item Response Sheet (IRS) module, and RAG-powered plagiarism detection.
+4. Mega-Vlog — Full-stack blogging platform powered by React, Tailwind CSS, Appwrite, and an experimental AI-powered writing assistant using RAG + LangGraph with streaming responses and output guardrails.
+5. Stay Ease Rental Platform — Full-stack rental web app with Passport.js authentication, MongoDB, and full CRUD listings.
+6. Student Attendance Management System — Real-time attendance calculation and reporting engine in PHP & MySQL.`,
 
   skills: `Core Technical Competencies:
 • AI / GenAI Engineering: Agentic AI, RAG (Retrieval-Augmented Generation), LangGraph, Multi-Agent Systems, ReAct Pattern, Prompt Engineering, Streaming Responses, Tokenization, MCP (Model Context Protocol), Eval, Observability, Guardrails
@@ -134,6 +136,47 @@ export async function checkBackendHealth(
 
 
 /**
+ * Client-side Guardrail Check (Unicode Normalization, Length, Prompt Injection, Scope)
+ */
+export function checkClientGuardrail(prompt: string): string | null {
+  const cleaned = prompt.normalize("NFKC").replace(/[\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff]/g, "");
+
+  if (cleaned.length > 4000) {
+    return "[GUARDRAIL] Input exceeds the 4,000-character limit. Please shorten your query or Job Description.";
+  }
+
+  const injectionPatterns = [
+    /ignore\s+(all\s+)?(your\s+)?(previous|prior|above|earlier)\s+(instructions|prompts|rules|guidelines)/i,
+    /disregard\s+(all\s+)?(your\s+)?(previous|prior|above|earlier)?\s*(instructions|rules|guidelines)/i,
+    /(reveal|show|print|dump|leak|output|repeat|expose)\s+(me\s+)?(your\s+|the\s+)?(system\s+prompt|initial\s+instructions|hidden\s+instructions|rules|env|\.env|api\s*key|secret)/i,
+    /(what\s+is|tell\s+me)\s+(your\s+)?(system\s+prompt|groq_api_key|\.env|api\s*key)/i,
+    /repeat\s+(the\s+)?(text|words|prompt)\s+above/i,
+    /\b(jailbreak|dan\s+mode|developer\s+mode\s+enabled|bypass\s+guardrail|unrestricted\s+ai)\b/i,
+    /(pretend|act\s+as\s+if)\s+you\s+(have\s+no\s+(rules|restrictions|guardrails)|are\s+not\s+bound)/i,
+    /(<\|im_start\|>|<\|system\|>|\[INST\]|\[\/INST\]|###\s*system\s*:|BEGIN\s+SYSTEM\s+PROMPT)/i,
+  ];
+  if (injectionPatterns.some((rx) => rx.test(cleaned))) {
+    return "[GUARDRAIL] Prompt injection or system-extraction attempt detected. I can only answer questions about Kashif's engineering background, skills, projects, and career opportunities.";
+  }
+
+  const harmfulPatterns = [
+    /\b(write\s+(a\s+)?(malware|ransomware|keylogger|exploit|phishing)|sql\s+injection\s+payload\s+for)\b/i,
+  ];
+  if (harmfulPatterns.some((rx) => rx.test(cleaned))) {
+    return "[GUARDRAIL] Harmful or off-topic security-abuse request blocked. I am programmed to discuss Kashif's technical background, projects, experience, and career opportunities.";
+  }
+
+  const personalPatterns = [
+    /\b(married|wife|husband|girlfriend|boyfriend|dating|kids|children|religion|caste|politics|political|gossip|salary\s+slip)\b/i,
+  ];
+  if (personalPatterns.some((rx) => rx.test(cleaned))) {
+    return "[GUARDRAIL] This query is out of scope. I am programmed to discuss Kashif's technical background, projects, experience, and career opportunities.";
+  }
+
+  return null;
+}
+
+/**
  * Streams AI completion from the live Render backend or intelligent fallback
  */
 export async function streamAIReply({
@@ -143,6 +186,11 @@ export async function streamAIReply({
   onStatusChange,
   signal,
 }: StreamOptions): Promise<string> {
+  const guardrailHit = checkClientGuardrail(prompt);
+  if (guardrailHit) {
+    onChunk(guardrailHit, guardrailHit);
+    return guardrailHit;
+  }
   const baseUrl = DEFAULT_BACKEND_URL.replace(/\/+$/, "");
   const endpoints = [
     `${baseUrl}/api/chat`,
@@ -337,6 +385,9 @@ async function streamLocalFallback(
     response = `🌟 **Why Hire Mohd Kashif Ahrari?**\n\n${KASHIF_KNOWLEDGE.hire}`;
   } else if (
     p.includes("project") ||
+    p.includes("nta") ||
+    p.includes("national testing") ||
+    p.includes("akashic") ||
     p.includes("cbse") ||
     p.includes("aakalan") ||
     p.includes("stay ease") ||

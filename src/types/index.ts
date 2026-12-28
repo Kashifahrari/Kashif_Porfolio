@@ -68,7 +68,7 @@ export interface ProjectData {
   github: string;
 }
 
-export type ProjectKey = 'cba' | 'stayease' | 'megavlog' | 'attendance';
+export type ProjectKey = 'nta' | 'cba' | 'stayease' | 'megavlog' | 'attendance';
 
 // --- Certificate Types ---
 export type CertCategory = 'web' | 'internship' | 'security' | 'course';

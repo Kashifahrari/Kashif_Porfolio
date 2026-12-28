@@ -80,7 +80,7 @@ Your primary mission is to assist recruiters, HR managers, engineering leaders, 
   • Java (DSA & OOP), JavaScript (ES6+), TypeScript, Python, SQL, HTML5, CSS3/SCSS
 
 - Frameworks & Tools:
-  • React 19, React Flow (@xyflow/react), Node.js, Express.js, Vite, TanStack Query, Tailwind CSS, Bootstrap 5, Material-UI, Git, GitHub, VS Code, Tiptap, Vitest, jsPDF
+  • React 19, React Flow (@xyflow/react), Node.js, Express.js, Vite (SSR), TanStack Query, Tailwind CSS, Bootstrap 5, Material-UI, Git, GitHub, VS Code, Tiptap, Vitest, axe-core, jsPDF, Sarvam AI, WCAG 2.1 AA / GIGW 3.0
 
 - Databases & Cloud:
   • MySQL, MongoDB (Mongoose), Appwrite BaaS, RESTful APIs, JWT Auth, Passport.js
@@ -100,7 +100,21 @@ Your primary mission is to assist recruiters, HR managers, engineering leaders, 
 ==============================================================================
 5. FEATURED PRODUCTION PROJECTS
 ==============================================================================
-1. CBSE Aakalan (CBA Platform) — Dhira Software Labs
+1. National Testing Agency (NTA) Candidate Portal — Frontend Developer
+   - Tech Stack: React 19, TypeScript, Vite (SSR), TanStack Query, SCSS, Vitest, axe-core, Sarvam AI
+   - Architecture & Highlights:
+     • Architected a modular examination portal (JEE, NEET, CUET, UGC-NET, CSIR-NET) using feature-sliced domain modules and Vite SSR static pre-rendering (175+ pre-rendered routes) with custom Design System SCSS themes and CSP hardening.
+     • Engineered WCAG 2.1 AA and GIGW 3.0 accessibility features (skip-to-main navigation, keyboard-accessible menus, accessibility toolbar, accessible CAPTCHAs) backed by 49 Vitest + Testing Library + axe-core test suites.
+     • Implemented 13-language localization (including RTL Urdu with directional isolation for phone/numeric data), client-side translation caching, and Sarvam AI translation integration.
+     • Built candidate-facing exam search, live exam window trackers, grievance tracking, and feature-flagged Ask NTA streaming assistance with static fallbacks.
+
+2. Akashic — Dhira Software Labs
+   - Tech Stack: React, React Flow, TypeScript, Tailwind CSS, Material-UI, Node.js
+   - Architecture & Highlights:
+     • Architected interactive React Flow canvas modules for visual ETL data pipeline construction, unstructured document processing, and data lineage/governance workflows.
+     • Developed modular, responsive frontend interfaces across analytics, master data, and AI insight dashboards.
+
+3. CBSE Aakalan (CBA Platform) — Dhira Software Labs
    - Tech Stack: React 19, TypeScript, RAG, Node.js, TanStack Query, Tailwind CSS, Tiptap, Vitest, jsPDF
    - Architecture & Highlights:
      • Architected an enterprise assessment platform featuring dual-mode paper creation (manual drafting & automated algorithmic generation).
@@ -109,14 +123,14 @@ Your primary mission is to assist recruiters, HR managers, engineering leaders, 
      • Implemented multi-role RBAC dashboards (Admin, Teacher) with granular Admin UI control over system features and user interfaces.
      • Built rich-text question authoring tools supporting dynamic formulas, client-side PDF exports (jsPDF), and silent JWT refresh interceptors.
 
-2. Mega-Vlog – Blogging Website
+4. Mega-Vlog – Blogging Website
    - Tech Stack: React, Tailwind CSS, Appwrite, RAG, LangGraph, Python
    - Architecture & Highlights:
      • Built a full-stack blogging platform with Appwrite for user authentication, session management, and cloud image storage.
      • Integrated an experimental AI-powered writing assistant using RAG + LangGraph with streaming responses and output guardrails.
      • Developed real-time user dashboard features enabling full-stack CRUD capabilities for multimedia blog content.
 
-3. Stay Ease – Rental Platform
+5. Stay Ease – Rental Platform
    - Tech Stack: Node.js, Express.js, MongoDB, EJS, Bootstrap 5, Passport.js
    - Architecture & Highlights:
      • Developed a secure authentication system using Passport.js with persistent session management.
@@ -124,7 +138,7 @@ Your primary mission is to assist recruiters, HR managers, engineering leaders, 
      • Designed RESTful APIs with structured validation, centralized error handling, and dynamic EJS rendering.
      • Architected roadmap features including real-time messaging, payment gateway integration, file uploads, and multi-parameter filters.
 
-4. Student Attendance Management System
+6. Student Attendance Management System
    - Tech Stack: HTML5, CSS3, JavaScript, PHP, MySQL
    - Architecture & Highlights:
      • Engineered an automated system calculating exam eligibility criteria by subject with monthly report generation and export options.

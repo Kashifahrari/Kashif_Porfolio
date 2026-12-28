@@ -53,7 +53,7 @@
       "heading": "मेरे <span>बारे में</span>",
       "subtitle": "सॉफ्टवेयर इंजीनियर और फुल-स्टैक डेवलपर",
       "greeting": "नमस्ते! आपको यहाँ देखकर खुशी हुई।",
-      "bio": "नमस्ते! मैं <strong>मो. काशिफ</strong> हूँ, <strong>Dhira Software Labs</strong> में सॉफ्टवेयर इंजीनियर और <strong>कैम्ब्रिज इंस्टीट्यूट ऑफ टेक्नोलॉजी</strong> से कंप्यूटर साइंस में बी.ई. (8.66 CGPA / 86.6%)। मैं <strong>Agentic AI, RAG, LangGraph, React 19, TypeScript, React Flow, Node.js, Express, Java (DSA)</strong> और <strong>SQL / MongoDB</strong> में विशेषज्ञ हूँ। मैंने <strong>CBSE Aakalan (CBA Platform)</strong>, <strong>Stay Ease Rental Platform</strong> और <strong>Mega-Vlog</strong> जैसे प्लेटफॉर्म बनाए हैं। इसके अतिरिक्त, मैं <strong>GeeksforGeeks पर 80,000+ पाठकों</strong> के साथ प्रकाशित लेखक हूँ।",
+      "bio": "नमस्ते! मैं <strong>मो. काशिफ</strong> हूँ, <strong>Dhira Software Labs</strong> में सॉफ्टवेयर इंजीनियर और <strong>कैम्ब्रिज इंस्टीट्यूट ऑफ टेक्नोलॉजी</strong> से कंप्यूटर साइंस में बी.ई. (8.66 CGPA / 86.6%)। मैं <strong>Agentic AI, RAG, LangGraph, React 19, TypeScript, React Flow, Node.js, Express, Java (DSA)</strong> और <strong>SQL / MongoDB</strong> में विशेषज्ञ हूँ। मैंने <strong>National Testing Agency (NTA) Candidate Portal</strong>, <strong>CBSE Aakalan (CBA Platform)</strong>, <strong>Stay Ease Rental Platform</strong> और <strong>Mega-Vlog</strong> जैसे प्लेटफॉर्म बनाए हैं। इसके अतिरिक्त, मैं <strong>GeeksforGeeks पर 80,000+ पाठकों</strong> के साथ प्रकाशित लेखक हूँ।",
       "paragraph": "मैं आधुनिक डिजाइन सिस्टम और सहज उपयोगकर्ता अनुभवों के साथ उच्च-प्रदर्शन, सुलभ और रिस्पॉन्सिव एंटरप्राइज वेब आर्किटेक्चर तैयार करता हूँ।",
       "cta": "बातचीत करें",
       "contact": "संपर्क करें",
@@ -62,6 +62,11 @@
     "projects": {
       "title": "प्रमुख <span>प्रोजेक्ट्स</span>",
       "subtitle": "एंटरप्राइज प्लेटफॉर्म्स, फुल-स्टैक सिस्टम और मेरे द्वारा निर्मित प्रोडक्शन इंजीनियरिंग समाधानों का संग्रह।",
+      "project_nta": {
+        "title": "National Testing Agency (NTA) Candidate Portal",
+        "desc": "JEE, NEET, CUET, UGC-NET, CSIR-NET के लिए मॉड्यूलर परीक्षा पोर्टल, जिसमें Vite SSR (175+ प्री-रेंडर्ड रूट्स), WCAG 2.1 AA / GIGW 3.0 एक्सेसिबिलिटी, 13-भाषा लोकलाइज़ेशन (RTL उर्दू सहित) और Sarvam AI अनुवाद शामिल हैं।",
+        "link": "आर्किटेक्चर देखें ⚡"
+      },
       "project1": {
         "title": "CBSE Aakalan (CBA Platform)",
         "desc": "Dhira Software Labs में CBSE के लिए विकसित एंटरप्राइज असेसमेंट मैनेजमेंट प्लेटफॉर्म, जिसमें ऑटोमेटेड क्वेश्चन बैंकिंग, आइटम रिस्पांस शीट (IRS) मॉड्यूल, RAG-आधारित साहित्यिक चोरी ऑडिट, TanStack Query स्टेट मैनेजमेंट और jsPDF के माध्यम से प्रिंट-रेडी PDF एक्सपोर्ट की सुविधा है।",

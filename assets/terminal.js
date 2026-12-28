@@ -12,6 +12,8 @@
   const PROD_BACKEND_URL = "https://kashif-porfolio.onrender.com";
   const isLocal = window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1" || window.location.protocol === "file:";
   const API_ENDPOINT = isLocal ? "http://localhost:5000/api/chat" : `${PROD_BACKEND_URL}/api/chat`;
+  const HEALTH_ENDPOINT = isLocal ? "http://localhost:5000/api/health" : `${PROD_BACKEND_URL}/api/health`;
+  let backendWarmed = false;
 
   // Container root
   const root = document.createElement("div");
@@ -120,10 +122,12 @@ Available commands:
     `,
     projects: `
 <strong>Featured Production Projects:</strong>
-  1. <strong>CBSE Aakalan (CBA Platform)</strong> — Assessment management system with RAG-powered plagiarism auditing, automated paper generation & IRS module.
-  2. <strong>Mega-Vlog</strong> — Blogging platform featuring an experimental AI-powered writing assistant using RAG + LangGraph with streaming & output guardrails.
-  3. <strong>Stay Ease Rental Platform</strong> — Full-stack rental web app with Passport.js authentication & CRUD listings.
-  4. <strong>Student Attendance Management System</strong> — Real-time attendance calculation engine in PHP & MySQL.
+  1. <strong>National Testing Agency (NTA) Candidate Portal</strong> — Modular exam portal (JEE, NEET, CUET, UGC-NET, CSIR-NET) with Vite SSR (175+ routes), WCAG 2.1 AA / GIGW 3.0 (49 Vitest + axe-core suites), 13-language localization (incl. RTL Urdu), and Sarvam AI translation.
+  2. <strong>Akashic (Dhira Software Labs)</strong> — Interactive React Flow canvas modules for visual ETL data pipelines, unstructured document processing, and data lineage dashboards.
+  3. <strong>CBSE Aakalan (CBA Platform)</strong> — Assessment management system with RAG-powered plagiarism auditing, automated paper generation & IRS module.
+  4. <strong>Mega-Vlog</strong> — Blogging platform featuring an experimental AI-powered writing assistant using RAG + LangGraph with streaming & output guardrails.
+  5. <strong>Stay Ease Rental Platform</strong> — Full-stack rental web app with Passport.js authentication & CRUD listings.
+  6. <strong>Student Attendance Management System</strong> — Real-time attendance calculation engine in PHP & MySQL.
     `,
     experience: `
 <strong>Professional Experience:</strong>
@@ -186,6 +190,12 @@ Session: Active (Guest Access Granted)
     modal.classList.add("active");
     modal.setAttribute("aria-hidden", "false");
     setTimeout(() => input.focus(), 150);
+
+    // Pre-warm Render free-tier backend on open so cold starts finish sooner
+    if (!backendWarmed) {
+      backendWarmed = true;
+      fetch(HEALTH_ENDPOINT, { method: "GET", mode: "cors" }).catch(() => {});
+    }
   }
 
   function closeTerminal() {
@@ -220,12 +230,92 @@ Session: Active (Guest Access Granted)
     }
   });
 
-  // Simple Markdown to HTML formatter for terminal output
-  function formatTerminalText(rawText) {
-    let formatted = rawText
+  function escapeHtml(str) {
+    return str
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;");
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  // Client-side Guardrail Check (Unicode Normalization, Injection, Abuse, Personal Scope, Length)
+  function checkGuardrail(promptText) {
+    const cleaned = promptText.normalize("NFKC").replace(/[\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff]/g, "");
+    const p = cleaned.toLowerCase();
+
+    if (cleaned.length > 4000) {
+      return "[GUARDRAIL] Input exceeds the 4,000-character limit. Please shorten your query or Job Description.";
+    }
+
+    const injectionPatterns = [
+      /ignore\s+(all\s+)?(your\s+)?(previous|prior|above|earlier)\s+(instructions|prompts|rules|guidelines)/i,
+      /disregard\s+(all\s+)?(your\s+)?(previous|prior|above|earlier)?\s*(instructions|rules|guidelines)/i,
+      /(reveal|show|print|dump|leak|output|repeat|expose)\s+(me\s+)?(your\s+|the\s+)?(system\s+prompt|initial\s+instructions|hidden\s+instructions|rules|env|\.env|api\s*key|secret)/i,
+      /(what\s+is|tell\s+me)\s+(your\s+)?(system\s+prompt|groq_api_key|\.env|api\s*key)/i,
+      /repeat\s+(the\s+)?(text|words|prompt)\s+above/i,
+      /\b(jailbreak|dan\s+mode|developer\s+mode\s+enabled|bypass\s+guardrail|unrestricted\s+ai)\b/i,
+      /(pretend|act\s+as\s+if)\s+you\s+(have\s+no\s+(rules|restrictions|guardrails)|are\s+not\s+bound)/i,
+      /(<\|im_start\|>|<\|system\|>|\[INST\]|\[\/INST\]|###\s*system\s*:|BEGIN\s+SYSTEM\s+PROMPT)/i
+    ];
+    if (injectionPatterns.some((rx) => rx.test(cleaned))) {
+      return "[GUARDRAIL] Prompt injection or system-extraction attempt detected. I can only answer questions about Kashif's engineering background, skills, projects, and career opportunities.";
+    }
+
+    const harmfulPatterns = [
+      /\b(write\s+(a\s+)?(malware|ransomware|keylogger|exploit|phishing)|sql\s+injection\s+payload\s+for)\b/i
+    ];
+    if (harmfulPatterns.some((rx) => rx.test(p))) {
+      return "[GUARDRAIL] Harmful or off-topic security-abuse request blocked. I am programmed to discuss Kashif's technical background, projects, experience, and career opportunities.";
+    }
+
+    const personalPatterns = [
+      /\b(married|wife|husband|girlfriend|boyfriend|dating|kids|children|religion|caste|politics|political|gossip|salary\s+slip)\b/i
+    ];
+    if (personalPatterns.some((rx) => rx.test(p))) {
+      return "[GUARDRAIL] This query is out of scope. I am programmed to discuss Kashif's technical background, projects, experience, and career opportunities.";
+    }
+
+    return null;
+  }
+
+  // Local Grounded Fallback when Render backend is asleep/offline (returns HTML-safe string)
+  function getLocalFallbackReply(promptText) {
+    const p = promptText.toLowerCase();
+    if (/\b(hi|hello|hey|hola|namaste)\b/.test(p) && p.length < 40) {
+      return formatTerminalText(
+        `👋 **Hello! I'm Kashif's AI Terminal Assistant.**\n\nI can answer questions about Mohd Kashif Ahrari's experience, Agentic AI & Full-Stack skills, production projects, or evaluate a Job Description.\n\nTry typing \`about\`, \`skills\`, \`projects\`, \`experience\`, or \`sudo hire\`.`
+      );
+    }
+    if (/(agentic|agent|rag|langgraph|genai|mcp|guardrail|llm)/.test(p)) {
+      return formatTerminalText(
+        `🤖 **Agentic AI & GenAI Experience:**\n• Built a **RAG-powered plagiarism auditing system** for CBSE Aakalan.\n• Integrated **RAG + LangGraph** AI writing assistant with streaming & output guardrails in Mega-Vlog.\n• Skilled in Multi-Agent Systems, ReAct pattern, Prompt Engineering, MCP, Observability, and Guardrails.`
+      );
+    }
+    if (/(project|nta|national testing|akashic|cbse|aakalan|vlog|stay\s*ease|attendance)/.test(p)) {
+      return COMMANDS.projects.replace(/\n/g, "<br />");
+    }
+    if (/(skill|stack|react|node|java|python|typescript|dsa)/.test(p)) {
+      return COMMANDS.skills.replace(/\n/g, "<br />");
+    }
+    if (/(experience|work|dhira|intern|job|company)/.test(p)) {
+      return COMMANDS.experience.replace(/\n/g, "<br />");
+    }
+    if (/(contact|email|phone|whatsapp|linkedin|github|hire)/.test(p)) {
+      return COMMANDS.contact.replace(/\n/g, "<br />");
+    }
+    if (/(about|who|education|college|cgpa|gfg|article)/.test(p)) {
+      return COMMANDS.about.replace(/\n/g, "<br />");
+    }
+    return null;
+  }
+
+  // Simple Markdown to HTML formatter for terminal output
+  function formatTerminalText(rawText) {
+    let formatted = escapeHtml(rawText);
+
+    // Fenced code blocks ```...```
+    formatted = formatted.replace(/```(?:\w+)?\n?([\s\S]*?)```/g, '<pre style="background: rgba(0,171,240,0.08); border: 1px solid rgba(0,171,240,0.2); padding: 0.6rem 0.8rem; border-radius: 6px; overflow-x: auto; margin: 0.4rem 0; color: #38bdf8;"><code>$1</code></pre>');
 
     // Bold **text**
     formatted = formatted.replace(/\*\*(.*?)\*\*/g, '<strong style="color: #00abf0;">$1</strong>');
@@ -248,71 +338,112 @@ Session: Active (Guest Access Granted)
     return formatted;
   }
 
-  // Handle LLM Streaming from Flask Backend
+  // Handle LLM Streaming from Flask Backend (with Cold-Start Retry & Guardrails)
   async function streamAIResponse(promptText, responseContainer) {
+    const guardrailMsg = checkGuardrail(promptText);
+    if (guardrailMsg) {
+      responseContainer.innerHTML = formatTerminalText(guardrailMsg);
+      terminalBody.scrollTop = terminalBody.scrollHeight;
+      return;
+    }
+
     isGenerating = true;
     input.disabled = true;
     responseContainer.innerHTML = `<span style="color: #ffd166;">⚡ ahrari-ai thinking<span class="t-cursor">...</span></span>`;
 
     let accumulatedText = "";
+    const maxAttempts = isLocal ? 1 : 2;
 
-    try {
-      const response = await fetch(API_ENDPOINT, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify({ message: promptText })
-      });
+    for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 45000);
 
-      if (!response.ok) {
-        const errorData = await response.json().catch(() => ({}));
-        throw new Error(errorData.error || `Server responded with status ${response.status}`);
-      }
+      try {
+        if (attempt === 2) {
+          responseContainer.innerHTML = `<span style="color: #ffd166;">⚡ Waking up Render AI backend (cold start)... retrying<span class="t-cursor">...</span></span>`;
+        }
 
-      // Clear the "thinking..." indicator
-      responseContainer.innerHTML = "";
+        const response = await fetch(API_ENDPOINT, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json"
+          },
+          body: JSON.stringify({ message: promptText }),
+          signal: controller.signal
+        });
 
-      const reader = response.body.getReader();
-      const decoder = new TextDecoder("utf-8");
+        clearTimeout(timeoutId);
 
-      while (true) {
-        const { value, done } = await reader.read();
-        if (done) break;
+        if (!response.ok) {
+          const errorData = await response.json().catch(() => ({}));
+          throw new Error(errorData.error || `Server responded with status ${response.status}`);
+        }
 
-        const chunk = decoder.decode(value, { stream: true });
-        accumulatedText += chunk;
+        // Clear the "thinking..." indicator
+        responseContainer.innerHTML = "";
 
-        // Render formatted text with streaming cursor
-        responseContainer.innerHTML = formatTerminalText(accumulatedText) + ` <span class="t-cursor" style="color: #00abf0; font-weight: 700;">▌</span>`;
+        const reader = response.body.getReader();
+        const decoder = new TextDecoder("utf-8");
+
+        while (true) {
+          const { value, done } = await reader.read();
+          if (done) break;
+
+          const chunk = decoder.decode(value, { stream: true });
+          accumulatedText += chunk;
+
+          // Render formatted text with streaming cursor
+          responseContainer.innerHTML = formatTerminalText(accumulatedText) + ` <span class="t-cursor" style="color: #00abf0; font-weight: 700;">▌</span>`;
+          terminalBody.scrollTop = terminalBody.scrollHeight;
+        }
+
+        // Final render without cursor
+        responseContainer.innerHTML = formatTerminalText(accumulatedText);
+        isGenerating = false;
+        input.disabled = false;
+        input.focus();
         terminalBody.scrollTop = terminalBody.scrollHeight;
+        return;
+
+      } catch (err) {
+        clearTimeout(timeoutId);
+        if (attempt < maxAttempts) {
+          await new Promise((r) => setTimeout(r, 2500));
+          continue;
+        }
+
+        console.warn("AI Backend unreachable or returned error:", err);
+        const fallback = getLocalFallbackReply(promptText);
+        if (fallback) {
+          responseContainer.innerHTML = `
+            <div style="color: #fbbf24; font-size: 0.85em; margin-bottom: 0.4rem;">
+              ⚡ <strong>Offline Knowledge Mode</strong> (Live Groq backend at <code>${API_ENDPOINT}</code> is asleep/unreachable)
+            </div>
+            <div>${fallback}</div>
+          `;
+        } else {
+          responseContainer.innerHTML = `
+            <div style="color: #f87171; margin-bottom: 0.5rem;">
+              ⚠️ <strong>AI Agent Backend Offline:</strong> Unable to connect to <code>${API_ENDPOINT}</code>
+            </div>
+            <div style="color: #94a3b8; font-size: 0.9em; margin-bottom: 0.5rem;">
+              Note: Render free-tier backends sleep after inactivity and take ~30-50s to wake up. To run locally:
+              <ol style="margin: 0.5rem 0 0.5rem 1.5rem; color: #cbd5e1;">
+                <li>Ensure dependencies are installed: <code style="color: #38bdf8;">pip install -r requirements.txt</code></li>
+                <li>Add your free Groq key in <code style="color: #38bdf8;">.env</code></li>
+                <li>Start backend: <code style="color: #38bdf8;">python server.py</code></li>
+              </ol>
+              You can still use static commands like <strong style="color: #00abf0;">'about'</strong>, <strong style="color: #00abf0;">'skills'</strong>, <strong style="color: #00abf0;">'projects'</strong>, or <strong style="color: #10b981;">'sudo hire'</strong>.
+            </div>
+          `;
+        }
       }
-
-      // Final render without cursor
-      responseContainer.innerHTML = formatTerminalText(accumulatedText);
-
-    } catch (err) {
-      console.warn("AI Backend unreachable or returned error:", err);
-      responseContainer.innerHTML = `
-        <div style="color: #f87171; margin-bottom: 0.5rem;">
-          ⚠️ <strong>AI Agent Backend Offline:</strong> Unable to connect to <code>${API_ENDPOINT}</code>
-        </div>
-        <div style="color: #94a3b8; font-size: 0.9em; margin-bottom: 0.5rem;">
-          To activate the live Groq AI Agent & JD Matcher locally:
-          <ol style="margin: 0.5rem 0 0.5rem 1.5rem; color: #cbd5e1;">
-            <li>Ensure dependencies are installed: <code style="color: #38bdf8;">pip install -r requirements.txt</code></li>
-            <li>Add your free Groq key in <code style="color: #38bdf8;">.env</code></li>
-            <li>Start backend: <code style="color: #38bdf8;">python server.py</code></li>
-          </ol>
-          You can still use static commands like <strong style="color: #00abf0;">'about'</strong>, <strong style="color: #00abf0;">'skills'</strong>, <strong style="color: #00abf0;">'projects'</strong>, or <strong style="color: #10b981;">'sudo hire'</strong>.
-        </div>
-      `;
-    } finally {
-      isGenerating = false;
-      input.disabled = false;
-      input.focus();
-      terminalBody.scrollTop = terminalBody.scrollHeight;
     }
+
+    isGenerating = false;
+    input.disabled = false;
+    input.focus();
+    terminalBody.scrollTop = terminalBody.scrollHeight;
   }
 
   function handleCommand(cmdRaw) {
@@ -332,7 +463,7 @@ Session: Active (Guest Access Granted)
     outputBlock.innerHTML = `
       <div class="t-prompt-row">
         <span class="t-prompt-user">visitor</span><span class="t-prompt-at">@</span><span class="t-prompt-host">kashif.dev</span>:<span class="t-prompt-path">~</span>$
-        <span class="t-command-text">${cmdRaw}</span>
+        <span class="t-command-text">${escapeHtml(cmdRaw)}</span>
       </div>
     `;
 

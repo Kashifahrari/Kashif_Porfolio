@@ -187,6 +187,7 @@ const AboutPreview = () => {
 
 // ─── Projects Section ─────────────────────────────────────────────
 const PROJECTS = [
+  { key: "nta" as ProjectKey, icon: "bx-globe", color: "#00abf0", category: "SSR & Accessibility", title: "National Testing Agency (NTA) Candidate Portal", desc: "Modular exam portal (JEE, NEET, CUET, UGC-NET, CSIR-NET) with Vite SSR (175+ routes), WCAG 2.1 AA / GIGW 3.0 (49 test suites), 13 languages (incl. RTL Urdu), and Sarvam AI.", tags: ["React 19", "TypeScript", "Vite (SSR)", "TanStack Query", "SCSS", "WCAG 2.1 AA"] },
   { key: "cba" as ProjectKey, icon: "bx-buildings", color: "#00abf0", category: "Enterprise System", title: "CBSE Aakalan (CBA Platform)", desc: "Assessment platform at Dhira Software Labs. Dual paper creation, IRS module, RAG plagiarism audit, TanStack Query & jsPDF export.", tags: ["React 19", "TypeScript", "RAG", "TanStack Query", "jsPDF"] },
   { key: "stayease" as ProjectKey, icon: "bx-home-alt", color: "#4ecdc4", category: "Full-Stack Web App", title: "Stay Ease Rental Platform", desc: "Full-stack rental listing platform with Passport.js authentication, CRUD operations, and a modern UI.", tags: ["Node.js", "Express.js", "MongoDB", "Passport.js", "Bootstrap 5"] },
   { key: "megavlog" as ProjectKey, icon: "bx-pencil", color: "#ffd166", category: "Agentic AI Platform", title: "Mega-Vlog", desc: "Modern blogging platform featuring an experimental LangGraph + RAG writing assistant with streaming and output guardrails.", tags: ["React", "Agentic AI", "LangGraph", "RAG", "Appwrite"] },
@@ -205,18 +206,21 @@ const ProjectsSection = () => {
       <div className="projects-grid">
         {PROJECTS.map((p) => {
           const iconClassMap: Record<string, string> = {
+            nta: "web",
             cba: "web",
             stayease: "backend",
             megavlog: "data",
             attendance: "web"
           };
           const categoryMap: Record<string, string> = {
+            nta: "SSR & WCAG 2.1 AA",
             cba: "Enterprise Platform",
             stayease: "Rental Platform",
             megavlog: "Full-Stack Web",
             attendance: "Management System"
           };
           const iconGlyphMap: Record<string, string> = {
+            nta: "bx-globe",
             cba: "bx-layer",
             stayease: "bx-home-heart",
             megavlog: "bx-news",

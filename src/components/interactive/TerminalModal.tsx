@@ -35,10 +35,12 @@ const COMMANDS: Record<string, string> = {
   • <strong>Tools &amp; DevOps:</strong> Git, GitHub, Postman, jsPDF, Webpack, Vercel, VS Code
   • <strong>Currently Exploring:</strong> LLM Core Architectures, Multi-agent Orchestration, ARC-AGI Benchmarking Evaluation`,
   projects: `<strong>Featured Production Projects:</strong>
-  1. <strong>CBSE Aakalan (CBA Platform)</strong> — Assessment management system with RAG-powered plagiarism auditing, automated paper generation &amp; IRS module.
-  2. <strong>Mega-Vlog</strong> — Blogging platform featuring an experimental AI-powered writing assistant using RAG + LangGraph with streaming &amp; output guardrails.
-  3. <strong>Stay Ease Rental Platform</strong> — Full-stack rental web app with Passport.js authentication &amp; CRUD listings.
-  4. <strong>Student Attendance Management System</strong> — Real-time attendance calculation engine in PHP &amp; MySQL.`,
+  1. <strong>National Testing Agency (NTA) Candidate Portal</strong> — Modular exam portal (JEE, NEET, CUET, UGC-NET, CSIR-NET) with Vite SSR (175+ routes), WCAG 2.1 AA / GIGW 3.0 (49 test suites), 13-language localization (incl. RTL Urdu) &amp; Sarvam AI.
+  2. <strong>Akashic (Dhira Software Labs)</strong> — Interactive React Flow canvas modules for visual ETL pipelines, unstructured document processing &amp; data lineage.
+  3. <strong>CBSE Aakalan (CBA Platform)</strong> — Assessment management system with RAG-powered plagiarism auditing, automated paper generation &amp; IRS module.
+  4. <strong>Mega-Vlog</strong> — Blogging platform featuring an experimental AI-powered writing assistant using RAG + LangGraph with streaming &amp; output guardrails.
+  5. <strong>Stay Ease Rental Platform</strong> — Full-stack rental web app with Passport.js authentication &amp; CRUD listings.
+  6. <strong>Student Attendance Management System</strong> — Real-time attendance calculation engine in PHP &amp; MySQL.`,
   experience: `<strong>Professional Experience:</strong>
   • <strong>Software Engineer</strong> @ Dhira Software Labs (Jan 2026 – Present)
     - Fast-tracked following high-impact internship performance.

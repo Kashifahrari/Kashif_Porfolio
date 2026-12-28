@@ -45,8 +45,9 @@
                 </div>
                 <div class="resume-org">Dhira Software Labs Pvt. Ltd. • Remote (Jan 2026 – Present: Software Engineer | Sep 2025 – Dec 2025: Intern)</div>
                 <ul class="resume-bullets">
+                  <li>Architected the National Testing Agency (NTA) Candidate Portal (JEE, NEET, CUET, UGC-NET, CSIR-NET) with React 19, Vite SSR (175+ routes), WCAG 2.1 AA / GIGW 3.0 accessibility (49 Vitest + axe-core suites), 13-language localization (incl. RTL Urdu), and Sarvam AI translation.</li>
                   <li>Architected CBSE Aakalan (CBA Platform) enterprise assessment suite featuring dual-mode generation and RAG-powered plagiarism detection.</li>
-                  <li>Built Item Response Sheet (IRS) module and interactive canvas workflow rendering using React Flow and TanStack Query.</li>
+                  <li>Built Akashic &amp; IRS modules with interactive React Flow canvas workflows for visual ETL pipelines, data lineage, and TanStack Query.</li>
                   <li>Engineered client-side high-fidelity PDF synthesis with jsPDF and silent JWT refresh interceptors.</li>
                 </ul>
               </div>

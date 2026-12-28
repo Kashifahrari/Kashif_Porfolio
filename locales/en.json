@@ -53,7 +53,7 @@
       "heading": "About <span>Me</span>",
       "subtitle": "Software Engineer & Full-Stack Developer",
       "greeting": "Hi there! Glad to see you here.",
-      "bio": "Hello! I am <strong>Mohd Kashif</strong>, a Software Engineer at <strong>Dhira Software Labs</strong> (promoted from Full-Stack Intern) and Computer Science graduate from <strong>Cambridge Institute of Technology</strong> (8.66 CGPA / 86.6%). I specialize in <strong>Agentic AI, RAG, LangGraph, React 19, TypeScript, React Flow, Node.js, Express, Java (DSA),</strong> and <strong>SQL / MongoDB</strong>. I have engineered platforms like <strong>CBSE Aakalan (CBA Platform)</strong>, <strong>Stay Ease Rental Platform</strong>, and <strong>Mega-Vlog</strong>. Additionally, I am a published author on <strong>GeeksforGeeks with 80,000+ readers</strong> and proficient in AI-assisted productivity tools like ChatGPT and GitHub Copilot.",
+      "bio": "Hello! I am <strong>Mohd Kashif</strong>, a Software Engineer at <strong>Dhira Software Labs</strong> (promoted from Full-Stack Intern) and Computer Science graduate from <strong>Cambridge Institute of Technology</strong> (8.66 CGPA / 86.6%). I specialize in <strong>Agentic AI, RAG, LangGraph, React 19, TypeScript, React Flow, Node.js, Express, Java (DSA),</strong> and <strong>SQL / MongoDB</strong>. I have engineered platforms like <strong>National Testing Agency (NTA) Candidate Portal</strong>, <strong>CBSE Aakalan (CBA Platform)</strong>, <strong>Stay Ease Rental Platform</strong>, and <strong>Mega-Vlog</strong>. Additionally, I am a published author on <strong>GeeksforGeeks with 80,000+ readers</strong> and proficient in AI-assisted productivity tools like ChatGPT and GitHub Copilot.",
       "paragraph": "I create high-performance, accessible, and responsive enterprise web architectures with modern design systems and intuitive user experiences.",
       "cta": "Let's Talk",
       "contact": "Contact Me",
@@ -62,6 +62,11 @@
     "projects": {
       "title": "Featured <span>Projects</span>",
       "subtitle": "A showcase of enterprise platforms, full-stack systems, and production engineering solutions I've engineered.",
+      "project_nta": {
+        "title": "National Testing Agency (NTA) Candidate Portal",
+        "desc": "Modular examination portal (JEE, NEET, CUET, UGC-NET, CSIR-NET) with Vite SSR (175+ pre-rendered routes), WCAG 2.1 AA / GIGW 3.0 accessibility (49 Vitest + axe-core suites), 13-language localization (incl. RTL Urdu), and Sarvam AI translation.",
+        "link": "View Architecture & Specs ⚡"
+      },
       "project1": {
         "title": "CBSE Aakalan (CBA Platform)",
         "desc": "Enterprise assessment management platform for CBSE developed at Dhira Software Labs, featuring automated question banking, Item Response Sheet (IRS) module, RAG-powered plagiarism audit, TanStack Query state management, and print-ready PDF export via jsPDF.",

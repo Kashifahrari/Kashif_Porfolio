@@ -1,0 +1,40 @@
+name: Guardrails & Portfolio Regression CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  guardrail-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install backend dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run behavioral, egress, chaos & ablation guardrail tests
+        run: python -m unittest tests/test_guardrails.py -v
+
+      - name: Validate JSON locales & prompt module
+        run: |
+          python -c "import json, prompt; [json.load(open(p, encoding='utf-8')) for p in ['locales/en.json','locales/hi.json','public/locales/en.json','public/locales/hi.json']]; assert 'National Testing Agency' in prompt.RESUME_SYSTEM_PROMPT"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Syntax-check terminal & modal scripts
+        run: |
+          node --check assets/terminal.js
+          node --check assets/project-modal.js
+          node --check assets/resume-modal.js

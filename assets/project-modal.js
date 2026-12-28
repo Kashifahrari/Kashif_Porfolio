@@ -8,6 +8,27 @@
   if (document.getElementById("projectModalRoot")) return;
 
   const PROJECTS_DATA = {
+    nta: {
+      title: "National Testing Agency (NTA) Candidate Portal",
+      category: "SSR Examination Portal & Accessibility",
+      company: "Frontend Developer",
+      tagline: "Modular national examination portal (JEE, NEET, CUET, UGC-NET, CSIR-NET) with Vite SSR (175+ pre-rendered routes), WCAG 2.1 AA / GIGW 3.0 compliance, and 13-language localization.",
+      architecture: [
+        { title: "Frontend & SSR", desc: "React 19 + TypeScript + Vite (SSR) — 175+ Routes" },
+        { title: "Accessibility & QA", desc: "WCAG 2.1 AA / GIGW 3.0 + 49 Vitest & axe-core Suites" },
+        { title: "Localization", desc: "13 Languages (incl. RTL Urdu) + Sarvam AI Translation" },
+        { title: "Candidate UX", desc: "Exam Search, Live Trackers, Grievance & Ask NTA" }
+      ],
+      problemSolved: "National examination candidates needed a high-speed, CSP-hardened, WCAG 2.1 AA & GIGW 3.0 compliant portal across 13 Indian languages (including RTL Urdu) with reliable static fallbacks.",
+      highlights: [
+        "Architected a modular examination portal (JEE, NEET, CUET, UGC-NET, CSIR-NET) using feature-sliced domain modules and Vite SSR static pre-rendering (175+ pre-rendered routes) with custom Design System SCSS themes and CSP hardening.",
+        "Engineered WCAG 2.1 AA and GIGW 3.0 accessibility features (skip-to-main navigation, keyboard-accessible menus, accessibility toolbar, accessible CAPTCHAs) backed by 49 Vitest + Testing Library + axe-core test suites.",
+        "Implemented 13-language localization (including RTL Urdu with directional isolation for phone/numeric data), client-side translation caching, and Sarvam AI translation integration.",
+        "Built candidate-facing exam search, live exam window trackers, grievance tracking, and feature-flagged Ask NTA streaming assistance with static fallbacks."
+      ],
+      techStack: ["React 19", "TypeScript", "Vite (SSR)", "TanStack Query", "SCSS", "Vitest", "axe-core", "Sarvam AI", "WCAG 2.1 AA"],
+      github: "https://github.com/Kashifahrari"
+    },
     cba: {
       title: "CBSE Aakalan (CBA Platform)",
       category: "Enterprise Assessment & RAG Auditing",
